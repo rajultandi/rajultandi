@@ -16,6 +16,16 @@ and prove it on video before a human approves anything.
 - Python build script that deep-merges per-role overrides and filters sections by tag (RenderCV / Typst)
 - Reproducible builds with Docker Compose and `uv` lockfiles
 
+### 🌍 Open-source contributions
+
+**[marimo-team/marimo#12423](https://github.com/marimo-team/marimo/pull/12423)**: fix PDF export showing `amp;` in LaTeX math (issue [#12421](https://github.com/marimo-team/marimo/issues/12421))
+- Reproduced the bug in the running marimo editor, traced it to HTML entities being escaped twice on the ipynb/PDF export path
+- Fixed it in `from_ir.py` with a regression test (108 tests passing), with before/after evidence
+
+[![Walkthrough: issue → reproduce → fix → verified PDF → PR (sound on)](contributions/marimo-12423.png)](contributions/marimo-12423.mp4)
+
+*▶ Click to watch the narrated walkthrough: issue → reproduce in the editor → fix → verified export → PR (1.5 min, sound on).*
+
 ### 🛠️ Tech I work with
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
