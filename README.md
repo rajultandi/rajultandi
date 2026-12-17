@@ -2,8 +2,8 @@
 
 **Full Stack & AI Engineer** · B.Tech Computer Science, LNCT Bhopal (2026) · Bhopal, India · open to relocation and remote
 
-I build developer tools around AI coding agents: agents that scout real issues, reproduce bugs, write the fix with a test,
-and prove it on video before a human approves anything.
+I build developer tools around AI coding agents, and I contribute fixes upstream to the open-source AI tools I use.
+My agents scout real issues, reproduce bugs, write the fix with a test, and prove it on video before a human approves anything.
 
 ### 🔧 Featured projects
 
@@ -16,7 +16,17 @@ and prove it on video before a human approves anything.
 - Python build script that deep-merges per-role overrides and filters sections by tag (RenderCV / Typst)
 - Reproducible builds with Docker Compose and `uv` lockfiles
 
-### 🌍 Open-source contributions
+### 🌍 Open source
+
+I fix real bugs in AI developer tools. I look for repos that merge outside contributors' PRs, pick an unclaimed issue,
+reproduce it in the running product, fix it with a regression test, and attach before/after video evidence to the PR.
+
+✅ **[Merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[In review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)**
+
+| Project | Status | Fix |
+|---|---|---|
+| [repowise](https://github.com/repowise-dev/repowise) · code index for AI coding agents | ✅ [#7557](https://github.com/repowise-dev/repowise/pull/7557) merged | Multi-token hook commands keep their quoting on Windows by running through Git Bash; unit tests added |
+| [marimo](https://github.com/marimo-team/marimo) · reactive Python notebook | 🟡 [#12423](https://github.com/marimo-team/marimo/pull/12423) in review | LaTeX math no longer shows `amp;` in ipynb/PDF export; regression test added |
 
 **[marimo-team/marimo#12423](https://github.com/marimo-team/marimo/pull/12423)**: fix PDF export showing `amp;` in LaTeX math (issue [#12421](https://github.com/marimo-team/marimo/issues/12421))
 - Reproduced the bug in the running marimo editor, traced it to HTML entities being escaped twice on the ipynb/PDF export path
