@@ -69,14 +69,14 @@ def contributions(items, repos):
                 f'<text x="{COLW - 16}" y="{ry}" class="st" fill="{color}" text-anchor="end">{label}</text>')
         border = "#3fb950" if any_merged else "#30363d"
         cards.append(
-            f'<g class="card" style="animation-delay:{0.35 + i * 0.12:.2f}s" transform="translate({x},{y})">'
+            f'<g transform="translate({x},{y})"><g class="card" style="animation-delay:{0.35 + i * 0.12:.2f}s">'
             f'<rect width="{COLW}" height="{h}" rx="12" fill="#161b22" stroke="{border}" stroke-opacity="{0.9 if any_merged else 1}"/>'
             f'<text x="16" y="30" class="repo">{escape(repo)}</text>'
-            + "".join(rows) + "</g>")
+            + "".join(rows) + "</g></g>")
     H = max(cols) + 8
     stat = lambda x, n, label, color, d: (
-        f'<g class="card" style="animation-delay:{d}s" transform="translate({x},64)">'
-        f'<text class="big" fill="{color}">{n}</text><text y="26" class="lbl">{label}</text></g>')
+        f'<g transform="translate({x},100)"><g class="card" style="animation-delay:{d}s">'
+        f'<text class="big" fill="{color}">{n}</text><text y="22" class="lbl">{label}</text></g></g>')
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
 <style>
 text{{font-family:{FONT};fill:#e6edf3}}
