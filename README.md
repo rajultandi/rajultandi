@@ -1,4 +1,4 @@
-# Hi, I'm Rajul Tandi 👋
+<img src="assets/header.svg" alt="Hi, I'm Rajul Tandi: Full Stack & AI Engineer" width="100%">
 
 **Full Stack & AI Engineer** · B.Tech Computer Science, LNCT Bhopal (2026) · Bhopal, India · open to relocation and remote
 
@@ -8,6 +8,11 @@ bundlers, formatters, API clients and AI agent apps.
 ### 🌍 Open source
 
 ✅ **[3 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[12 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 10 projects. Every PR comes with a regression test.
+
+<img src="assets/contributions.svg" alt="Open-source contributions: merged and in-review pull requests by project" width="100%">
+
+<details>
+<summary><b>What each PR fixes</b></summary>
 
 **Merged**
 
@@ -30,6 +35,8 @@ bundlers, formatters, API clients and AI agent apps.
 | [Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | 🟡 [#884](https://github.com/KnowifyLab/Understand-Anything/pull/884) | TOML reader treated `[` lines inside multi-line arrays and strings as section headers |
 | [repowise](https://github.com/repowise-dev/repowise) | 🟡 [#7585](https://github.com/repowise-dev/repowise/pull/7585) | Extract Helper no longer suggests a helper for a run of annotated JPA fields |
 | [marimo](https://github.com/marimo-team/marimo) | 🟡 [#12423](https://github.com/marimo-team/marimo/pull/12423) | LaTeX math no longer shows `amp;` in ipynb/PDF export |
+
+</details>
 
 ### 💡 What these fixes taught me
 
