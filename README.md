@@ -1,15 +1,15 @@
-<img src="assets/header.svg" alt="Hi, I'm Rajul Tandi: Full Stack & AI Engineer" width="100%">
+<p align="center"><img src="assets/header.svg" alt="Hi, I'm Rajul Tandi: Full Stack & AI Engineer" width="520"></p>
 
-**Full Stack & AI Engineer** · B.Tech Computer Science, LNCT Bhopal (2026) · Bhopal, India · open to relocation and remote
+<p align="center"><b>Full Stack & AI Engineer</b> · B.Tech CS, LNCT Bhopal (2026)<br>Bhopal, India · open to relocation and remote</p>
 
 I build developer tools around AI coding agents, and I fix bugs upstream in the open-source tools I use:
 bundlers, formatters, API clients and AI agent apps.
 
 ### 🌍 Open source
 
-✅ **[3 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[12 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 10 projects. Every PR comes with a regression test.
+<p align="center"><img src="assets/contributions.svg" alt="Open-source contributions: merged and in-review pull requests by project" width="520"></p>
 
-<img src="assets/contributions.svg" alt="Open-source contributions: merged and in-review pull requests by project" width="100%">
+✅ **[3 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[16 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 12 projects. Every PR comes with a regression test.
 
 <details>
 <summary><b>What each PR fixes</b></summary>
@@ -29,7 +29,9 @@ bundlers, formatters, API clients and AI agent apps.
 | [google/go-github](https://github.com/google/go-github) | 🟡 [#4812](https://github.com/google/go-github/pull/4812) | Wrong JSON tag (`member_url` vs `members_url`) left `EnterpriseTeam.MembersURL` always empty |
 | [microsoft/typespec](https://github.com/microsoft/typespec) | 🟡 [#12884](https://github.com/microsoft/typespec/pull/12884) · [#12885](https://github.com/microsoft/typespec/pull/12885) | Formatter crash on a comment between a member name and its value; stray blank line and extra indent for unions in decorator arguments |
 | [react/metro](https://github.com/react/metro) | 🟡 [#2464](https://github.com/react/metro/pull/2464) · [#2463](https://github.com/react/metro/pull/2463) | Constant folding removed block-declared functions used outside the block; SVG size read `<svg>` tags inside XML comments |
-| [docling-serve](https://github.com/docling-project/docling-serve) | 🟡 [#848](https://github.com/docling-project/docling-serve/pull/848) | "Copy as curl" broke for file names with commas or semicolons |
+| [docling-serve](https://github.com/docling-project/docling-serve) | 🟡 [#848](https://github.com/docling-project/docling-serve/pull/848) · [#849](https://github.com/docling-project/docling-serve/pull/849) · [#850](https://github.com/docling-project/docling-serve/pull/850) | "Copy as curl" broke for file names with commas or semicolons, and for option values starting with `<` or `@`; removing a file with Enter or Space also opened the file picker |
+| [llm-d-inference-sim](https://github.com/llm-d/llm-d-inference-sim) | 🟡 [#1102](https://github.com/llm-d/llm-d-inference-sim/pull/1102) | LoRA load and unload now return vLLM's success message instead of an empty body |
+| [microsoft-planner-mcp](https://github.com/aixolotl/microsoft-planner-mcp) | 🟡 [#98](https://github.com/aixolotl/microsoft-planner-mcp/pull/98) | Task filters that group conditions with parentheses raised an error instead of filtering |
 | [ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | 🟡 [#971](https://github.com/ai-job-search-dev/ai-job-search/pull/971) · [#975](https://github.com/ai-job-search-dev/ai-job-search/pull/975) | Posting guard now hides text styled to be invisible (background-coloured text, `content-visibility`, `filter: opacity(0)`, `overflow: clip`) |
 | [paperclip](https://github.com/paperclipai/paperclip) | 🟡 [#26477](https://github.com/paperclipai/paperclip/pull/26477) | Side panel kept losing its tab's scroll position when left through the launcher |
 | [Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | 🟡 [#884](https://github.com/KnowifyLab/Understand-Anything/pull/884) | TOML reader treated `[` lines inside multi-line arrays and strings as section headers |
@@ -45,6 +47,10 @@ bundlers, formatters, API clients and AI agent apps.
 - **Line-by-line parsing breaks on multi-line values.** A `[` at the start of a line is only a TOML section header outside arrays and strings.
 - **One-character typos can hide for a long time.** A wrong JSON tag fails silently: the field just stays empty. Fixing it in a public Go API is a breaking change.
 - **There are many ways to hide text with CSS.** Colour, opacity, visibility and clipping each need their own check.
+- **Shell-facing strings need more than quotes.** curl reads `<` and `@` at the start of a form value as "load a file", so a copied command can break even when it's quoted.
+- **Keyboard events bubble even when clicks don't.** Stopping a click doesn't stop the keydown, so a button inside a drop zone also triggered the drop zone.
+- **A simulator is only as good as its fidelity.** Clients that test against a fake vLLM need the same response bodies, not just the same status codes.
+- **Grammars have nodes you forget.** A parenthesized group is its own node in an OData filter tree, and the evaluator never handled it.
 - **Windows quoting differs from POSIX.** A command that works in Bash can lose its quoting on Windows unless it runs through the same shell.
 
 ### 🔧 Featured project
