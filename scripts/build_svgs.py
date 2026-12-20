@@ -84,7 +84,7 @@ def contributions(items, repos):
             rows.append(pill(16, ry, mg)
                         + f'<text x="{tx}" y="{ry}" class="num">{num}</text>'
                         + f'<text x="{tx + 8.5 * len(num) + 8:.0f}" y="{ry}" class="t">'
-                        f'{escape(clip(clean(p["title"]), 34 if mg else 32))}</text>')
+                        f'{escape(clip(clean(p["title"]), 42 if mg else 40))}</text>')
         lx = 16 + 8 * len(st) + 30
         meta = (f'<text x="16" y="56" class="meta">★ {st}</text>'
                 + (f'<circle cx="{lx}" cy="51" r="5" fill="{LANG.get(lang, MUTED)}"/>'
