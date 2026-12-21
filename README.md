@@ -9,7 +9,7 @@ bundlers, formatters, API clients and AI agent apps.
 
 <p align="center"><img src="assets/contributions.svg" alt="Open-source contributions: merged and in-review pull requests by project" width="520"></p>
 
-✅ **[3 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[16 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 12 projects. Every PR comes with a regression test.
+✅ **[5 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[18 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 11 projects. Every PR comes with a regression test.
 
 <details>
 <summary><b>What each PR fixes</b></summary>
@@ -18,7 +18,8 @@ bundlers, formatters, API clients and AI agent apps.
 
 | Project | PR | Fix |
 |---|---|---|
-| [react/metro](https://github.com/react/metro) · React Native bundler | ✅ [#2465](https://github.com/react/metro/pull/2465) | `import {'a-b' as x}` (string module names) no longer crashes the import/export transform |
+| [react/metro](https://github.com/react/metro) · React Native bundler | ✅ [#2465](https://github.com/react/metro/pull/2465) · [#2495](https://github.com/react/metro/pull/2495) | `import {'a-b' as x}` (string module names) no longer crashes the import/export transform; memoized inline requires no longer read an unset value from class fields |
+| [google/go-github](https://github.com/google/go-github) · Go client for the GitHub API | ✅ [#4812](https://github.com/google/go-github/pull/4812) | Wrong JSON tag (`member_url` vs `members_url`) left `EnterpriseTeam.MembersURL` always empty |
 | [career-ops](https://github.com/career-ops-hq/career-ops) · AI job search agent | ✅ [#9418](https://github.com/career-ops-hq/career-ops/pull/9418) | CV fact check no longer keeps a group's closing bracket on the last skill, which wrongly blocked real skills |
 | [repowise](https://github.com/repowise-dev/repowise) · code index for AI coding agents | ✅ [#7557](https://github.com/repowise-dev/repowise/pull/7557) | Multi-token hook commands keep their quoting on Windows by running through Git Bash |
 
@@ -26,17 +27,16 @@ bundlers, formatters, API clients and AI agent apps.
 
 | Project | PR | Fix |
 |---|---|---|
-| [google/go-github](https://github.com/google/go-github) | 🟡 [#4812](https://github.com/google/go-github/pull/4812) | Wrong JSON tag (`member_url` vs `members_url`) left `EnterpriseTeam.MembersURL` always empty |
+| [google/go-github](https://github.com/google/go-github) | 🟡 [#4818](https://github.com/google/go-github/pull/4818) · [#4819](https://github.com/google/go-github/pull/4819) | Backfill scan field read the wrong JSON key (`pattern_slug` vs `pattern_name`); RubyGems package metadata from webhooks was never decoded |
 | [microsoft/typespec](https://github.com/microsoft/typespec) | 🟡 [#12884](https://github.com/microsoft/typespec/pull/12884) · [#12885](https://github.com/microsoft/typespec/pull/12885) | Formatter crash on a comment between a member name and its value; stray blank line and extra indent for unions in decorator arguments |
 | [react/metro](https://github.com/react/metro) | 🟡 [#2464](https://github.com/react/metro/pull/2464) · [#2463](https://github.com/react/metro/pull/2463) | Constant folding removed block-declared functions used outside the block; SVG size read `<svg>` tags inside XML comments |
 | [docling-serve](https://github.com/docling-project/docling-serve) | 🟡 [#848](https://github.com/docling-project/docling-serve/pull/848) · [#849](https://github.com/docling-project/docling-serve/pull/849) · [#850](https://github.com/docling-project/docling-serve/pull/850) | "Copy as curl" broke for file names with commas or semicolons, and for option values starting with `<` or `@`; removing a file with Enter or Space also opened the file picker |
 | [llm-d-inference-sim](https://github.com/llm-d/llm-d-inference-sim) | 🟡 [#1102](https://github.com/llm-d/llm-d-inference-sim/pull/1102) | LoRA load and unload now return vLLM's success message instead of an empty body |
-| [microsoft-planner-mcp](https://github.com/aixolotl/microsoft-planner-mcp) | 🟡 [#98](https://github.com/aixolotl/microsoft-planner-mcp/pull/98) | Task filters that group conditions with parentheses raised an error instead of filtering |
+| [microsoft-planner-mcp](https://github.com/aixolotl/microsoft-planner-mcp) | 🟡 [#98](https://github.com/aixolotl/microsoft-planner-mcp/pull/98) · [#99](https://github.com/aixolotl/microsoft-planner-mcp/pull/99) | Task filters that group conditions with parentheses raised an error; a doubled quote (`'O''Brien'`) cut the rest of the filter |
 | [ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | 🟡 [#971](https://github.com/ai-job-search-dev/ai-job-search/pull/971) · [#975](https://github.com/ai-job-search-dev/ai-job-search/pull/975) | Posting guard now hides text styled to be invisible (background-coloured text, `content-visibility`, `filter: opacity(0)`, `overflow: clip`) |
 | [paperclip](https://github.com/paperclipai/paperclip) | 🟡 [#26477](https://github.com/paperclipai/paperclip/pull/26477) | Side panel kept losing its tab's scroll position when left through the launcher |
 | [Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | 🟡 [#884](https://github.com/KnowifyLab/Understand-Anything/pull/884) | TOML reader treated `[` lines inside multi-line arrays and strings as section headers |
-| [repowise](https://github.com/repowise-dev/repowise) | 🟡 [#7585](https://github.com/repowise-dev/repowise/pull/7585) | Extract Helper no longer suggests a helper for a run of annotated JPA fields |
-| [marimo](https://github.com/marimo-team/marimo) | 🟡 [#12423](https://github.com/marimo-team/marimo/pull/12423) | LaTeX math no longer shows `amp;` in ipynb/PDF export |
+| [repowise](https://github.com/repowise-dev/repowise) | 🟡 [#7585](https://github.com/repowise-dev/repowise/pull/7585) · [#7816](https://github.com/repowise-dev/repowise/pull/7816) | Extract Helper no longer suggests a helper for a run of annotated JPA fields; PHP method signatures keep their declared return type |
 
 </details>
 
