@@ -90,6 +90,7 @@ AI agents & LLM tooling · Browser automation (CDP) · DBMS & SQL · DNS, hostin
 ### 📫 Reach me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-rajultandi-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rajultandi/)
+[![CV](https://img.shields.io/badge/CV-Download_PDF-f4c95d?logo=readdotcv&logoColor=black)](https://rajultandi.github.io/rajultandi/Rajul_Tandi_CV.pdf)
 [![Email](https://img.shields.io/badge/Email-rajultandi@gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:rajultandi@gmail.com)
 
 💼 Open to **Full Stack / AI / GenAI Engineer** roles, available immediately.
