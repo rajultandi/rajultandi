@@ -9,7 +9,7 @@ bundlers, formatters, API clients, CSS tooling and AI agent apps.
 
 <p align="center"><img src="assets/contributions.svg" alt="Open-source contributions: merged and in-review pull requests by project" width="520"></p>
 
-✅ **[6 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[23 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 14 projects. Every PR comes with a regression test.
+✅ **[7 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[22 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 14 projects. Every PR comes with a regression test.
 
 <details>
 <summary><b>What each PR fixes</b></summary>
@@ -21,6 +21,7 @@ bundlers, formatters, API clients, CSS tooling and AI agent apps.
 | [react/metro](https://github.com/react/metro) · React Native bundler | ✅ [#2465](https://github.com/react/metro/pull/2465) · [#2495](https://github.com/react/metro/pull/2495) | `import {'a-b' as x}` (string module names) no longer crashes the import/export transform; memoized inline requires no longer read an unset value from class fields |
 | [google/go-github](https://github.com/google/go-github) · Go client for the GitHub API | ✅ [#4812](https://github.com/google/go-github/pull/4812) | Wrong JSON tag (`member_url` vs `members_url`) left `EnterpriseTeam.MembersURL` always empty |
 | [career-ops](https://github.com/career-ops-hq/career-ops) · AI job search agent | ✅ [#9418](https://github.com/career-ops-hq/career-ops/pull/9418) · [#9673](https://github.com/career-ops-hq/career-ops/pull/9673) | CV fact check no longer keeps a group's closing bracket on the last skill, which wrongly blocked real skills; Lever links with an array-style `lever-source[]` tracking param now match the saved posting |
+| [postcss](https://github.com/postcss/postcss) · CSS transformer | ✅ [#2242](https://github.com/postcss/postcss/pull/2242) | With `map.absolute`, a previous source map was never applied, so the result map lost the original sources |
 | [repowise](https://github.com/repowise-dev/repowise) · code index for AI coding agents | ✅ [#7557](https://github.com/repowise-dev/repowise/pull/7557) | Multi-token hook commands keep their quoting on Windows by running through Git Bash |
 
 **In review**
@@ -28,7 +29,6 @@ bundlers, formatters, API clients, CSS tooling and AI agent apps.
 | Project | PR | Fix |
 |---|---|---|
 | [google/go-github](https://github.com/google/go-github) | 🟡 [#4818](https://github.com/google/go-github/pull/4818) · [#4819](https://github.com/google/go-github/pull/4819) · [#4820](https://github.com/google/go-github/pull/4820) | Backfill scan field read the wrong JSON key (`pattern_slug` vs `pattern_name`); RubyGems package metadata from webhooks was never decoded; a repo's code security configuration status (`status`, tagged `state`) was always nil |
-| [postcss](https://github.com/postcss/postcss) | 🟡 [#2242](https://github.com/postcss/postcss/pull/2242) | With `map.absolute`, a previous source map was never applied, so the result map lost the original sources |
 | [slack-go/slack](https://github.com/slack-go/slack) | 🟡 [#1798](https://github.com/slack-go/slack/pull/1798) | Huddle recording `NoteTaking` was tagged `note_taking` while Slack sends `notetaking`, so it was always false |
 | [pipecat](https://github.com/pipecat-ai/pipecat) | 🟡 [#7570](https://github.com/pipecat-ai/pipecat/pull/7570) | One binary message that isn't UTF-8 (such as a protobuf frame) disconnected the RTVI client instead of being dropped with a warning |
 | [microsoft/typespec](https://github.com/microsoft/typespec) | 🟡 [#12884](https://github.com/microsoft/typespec/pull/12884) · [#12885](https://github.com/microsoft/typespec/pull/12885) | Formatter crash on a comment between a member name and its value; stray blank line and extra indent for unions in decorator arguments |
