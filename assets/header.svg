@@ -1,32 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="206" viewBox="0 0 520 206">
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="310" viewBox="0 0 520 310">
 <defs>
-<linearGradient id="n" x1="0" x2="1"><stop offset="0" stop-color="#58a6ff"/><stop offset=".5" stop-color="#bc8cff"/><stop offset="1" stop-color="#3fb950"/>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050d1f"/><stop offset=".75" stop-color="#0f2a52"/><stop offset="1" stop-color="#1b3f6e"/></linearGradient>
+<linearGradient id="n" x1="0" x2="1"><stop offset="0" stop-color="#f4c95d"/><stop offset=".5" stop-color="#ff9f43"/><stop offset="1" stop-color="#e63946"/>
 <animate attributeName="x1" values="0;-1;0" dur="8s" repeatCount="indefinite"/><animate attributeName="x2" values="1;2;1" dur="8s" repeatCount="indefinite"/></linearGradient>
-<filter id="blur" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="30"/></filter>
-<clipPath id="card"><rect width="520" height="206" rx="18"/></clipPath>
+<filter id="glow" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="8"/></filter>
+<clipPath id="card"><rect width="520" height="310" rx="18"/></clipPath>
 </defs>
 <style>
 text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
 .name{font-size:36px;font-weight:800}
-.hi{font-size:16px;fill:#8b949e;font-weight:600}
-.sub{font-size:19px;fill:#e6edf3;font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace}
-.chip{font-size:14px;fill:#c9d1d9}
+.hi{font-size:16px;fill:#f4c95d;font-weight:700;letter-spacing:.5px}
+.sub{font-size:18px;fill:#e6edf3;font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace}
+.chip{font-size:14px;fill:#dbe4ee}
 .cur{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}
-.o1{animation:f1 12s ease-in-out infinite}@keyframes f1{50%{transform:translate(120px,40px)}}
-.o2{animation:f2 14s ease-in-out infinite}@keyframes f2{50%{transform:translate(-140px,-30px)}}
-@media (prefers-reduced-motion:reduce){.cur,.o1,.o2{animation:none}}
+.tw{animation:tw 2.4s ease-in-out infinite}@keyframes tw{50%{opacity:.2}}
+.hat{transform-box:fill-box;transform-origin:center;animation:hat 3s ease-in-out infinite}@keyframes hat{50%{transform:rotate(-12deg) translateY(-3px)}}
+.voyage{animation:voy 30s linear infinite}@keyframes voy{from{transform:translateX(-520px)}to{transform:translateX(180px)}}
+.bob{transform-box:fill-box;transform-origin:center bottom;animation:bob 3s ease-in-out infinite}@keyframes bob{50%{transform:translateY(3px) rotate(-4deg)}}
+.flag{transform-box:fill-box;transform-origin:left;animation:flag .9s ease-in-out infinite}@keyframes flag{50%{transform:scaleX(.75)}}
+.w1{animation:w1 7s linear infinite}@keyframes w1{to{transform:translateX(-104px)}}.w2{animation:w2 5s linear infinite}@keyframes w2{to{transform:translateX(-130px)}}.w3{animation:w3 4s linear infinite}@keyframes w3{to{transform:translateX(-80px)}}
+@media (prefers-reduced-motion:reduce){.cur,.tw,.hat,.voyage,.bob,.flag,.w1,.w2,.w3{animation:none}}
 </style>
 <g clip-path="url(#card)">
-<rect width="520" height="206" fill="#0d1117"/>
-<circle class="o1" cx="80" cy="40" r="90" fill="#58a6ff" opacity=".28" filter="url(#blur)"/>
-<circle class="o2" cx="440" cy="170" r="100" fill="#bc8cff" opacity=".25" filter="url(#blur)"/>
+<rect width="520" height="310" fill="url(#sky)"/>
+<circle class="tw" style="animation-delay:0.00s" cx="16" cy="14" r="1.2" fill="#fff"/><circle class="tw" style="animation-delay:0.37s" cx="150" cy="16" r="1.6" fill="#fff"/><circle class="tw" style="animation-delay:0.74s" cx="240" cy="12" r="2.0" fill="#fff"/><circle class="tw" style="animation-delay:1.11s" cx="330" cy="30" r="1.2" fill="#fff"/><circle class="tw" style="animation-delay:1.48s" cx="360" cy="92" r="1.6" fill="#fff"/><circle class="tw" style="animation-delay:1.85s" cx="400" cy="64" r="2.0" fill="#fff"/><circle class="tw" style="animation-delay:2.22s" cx="430" cy="16" r="1.2" fill="#fff"/><circle class="tw" style="animation-delay:2.59s" cx="505" cy="84" r="1.6" fill="#fff"/><circle class="tw" style="animation-delay:2.96s" cx="420" cy="110" r="2.0" fill="#fff"/><circle class="tw" style="animation-delay:3.33s" cx="500" cy="128" r="1.2" fill="#fff"/><circle class="tw" style="animation-delay:3.70s" cx="310" cy="196" r="1.6" fill="#fff"/><circle class="tw" style="animation-delay:4.07s" cx="120" cy="200" r="2.0" fill="#fff"/><circle class="tw" style="animation-delay:4.44s" cx="220" cy="214" r="1.2" fill="#fff"/><circle class="tw" style="animation-delay:4.81s" cx="460" cy="206" r="1.6" fill="#fff"/>
+<circle cx="468" cy="46" r="30" fill="#f6e7b0" opacity=".35" filter="url(#glow)"/>
+<circle cx="468" cy="46" r="18" fill="#f6e7b0"/><circle cx="476" cy="40" r="15" fill="#0a1830" opacity=".9"/>
+<path class="w1" d="M0 238 q26.0 -6 52.0 0 t52.0 0 q26.0 -6 52.0 0 t52.0 0 q26.0 -6 52.0 0 t52.0 0 q26.0 -6 52.0 0 t52.0 0 q26.0 -6 52.0 0 t52.0 0 q26.0 -6 52.0 0 t52.0 0 q26.0 -6 52.0 0 t52.0 0 q26.0 -6 52.0 0 t52.0 0 q26.0 -6 52.0 0 t52.0 0 q26.0 -6 52.0 0 t52.0 0 q26.0 -6 52.0 0 t52.0 0 q26.0 -6 52.0 0 t52.0 0 V310 H0 Z" fill="#1d4e89" fill-opacity="0.55"/>
+<g transform="translate(380,248)"><g class="voyage"><g class="bob"><path d="M0 0 H96 L82 20 H12 Z" fill="#7a4a24" stroke="#4a2c14" stroke-width="1.5"/><rect x="12" y="5" width="72" height="3" fill="#a8703d"/><line x1="48" y1="0" x2="48" y2="-64" stroke="#4a2c14" stroke-width="3"/><path d="M50 -58 C78 -48 78 -14 50 -6 Z" fill="#f3ead3"/><path d="M46 -52 C24 -42 24 -16 46 -10 Z" fill="#e8dcc0"/><path class="flag" d="M48 -64 l20 4 l-20 5 Z" fill="#e63946"/><g transform="translate(61,-28) scale(0.36)"><g class=""><ellipse cx="0" cy="0" rx="27" ry="7" fill="#e9c46a" stroke="#b8892f" stroke-width="1.5"/><path d="M-14 0 C-15 -22 15 -22 14 0 Z" fill="#f1d27a" stroke="#b8892f" stroke-width="1.5"/><path d="M-14.3 -6 H14.3 L14.1 -1 H-14.1 Z" fill="#e63946"/></g></g><circle cx="58" cy="-40" r="2" fill="#3b2a1a"/><circle cx="64" cy="-40" r="2" fill="#3b2a1a"/></g></g></g>
+<path class="w2" d="M0 254 q32.5 -7 65.0 0 t65.0 0 q32.5 -7 65.0 0 t65.0 0 q32.5 -7 65.0 0 t65.0 0 q32.5 -7 65.0 0 t65.0 0 q32.5 -7 65.0 0 t65.0 0 q32.5 -7 65.0 0 t65.0 0 q32.5 -7 65.0 0 t65.0 0 q32.5 -7 65.0 0 t65.0 0 q32.5 -7 65.0 0 t65.0 0 q32.5 -7 65.0 0 t65.0 0 V310 H0 Z" fill="#16406f" fill-opacity="0.85"/><path class="w3" d="M0 268 q20.0 -5 40.0 0 t40.0 0 q20.0 -5 40.0 0 t40.0 0 q20.0 -5 40.0 0 t40.0 0 q20.0 -5 40.0 0 t40.0 0 q20.0 -5 40.0 0 t40.0 0 q20.0 -5 40.0 0 t40.0 0 q20.0 -5 40.0 0 t40.0 0 q20.0 -5 40.0 0 t40.0 0 q20.0 -5 40.0 0 t40.0 0 q20.0 -5 40.0 0 t40.0 0 q20.0 -5 40.0 0 t40.0 0 q20.0 -5 40.0 0 t40.0 0 q20.0 -5 40.0 0 t40.0 0 q20.0 -5 40.0 0 t40.0 0 q20.0 -5 40.0 0 t40.0 0 V310 H0 Z" fill="#0e2f55" fill-opacity="1"/>
 </g>
-<rect x=".5" y=".5" width="519" height="205" rx="18" fill="none" stroke="#30363d"/>
-<text x="28" y="40" class="hi">Hi there, I'm</text>
+<rect x=".5" y=".5" width="519" height="309" rx="18" fill="none" stroke="#30363d"/>
+<text x="28" y="40" class="hi">Ahoy! I'm</text>
 <text x="28" y="80" class="name" fill="url(#n)">Rajul Tandi</text>
-<clipPath id="c0"><rect x="0" y="92" height="36" width="520"><animate attributeName="width" dur="12.8s" repeatCount="indefinite" keyTimes="0;0.0000;0.0859;0.2461;0.2500;1" values="0;0;520;520;0;0"/></rect></clipPath><text x="28" y="118" class="sub" clip-path="url(#c0)">Full Stack &amp; AI Engineer</text><clipPath id="c1"><rect x="0" y="92" height="36" width="0"><animate attributeName="width" dur="12.8s" repeatCount="indefinite" keyTimes="0;0.2500;0.3359;0.4961;0.5000;1" values="0;0;520;520;0;0"/></rect></clipPath><text x="28" y="118" class="sub" clip-path="url(#c1)">Fixing bugs in open-source dev tools</text><clipPath id="c2"><rect x="0" y="92" height="36" width="0"><animate attributeName="width" dur="12.8s" repeatCount="indefinite" keyTimes="0;0.5000;0.5859;0.7461;0.7500;1" values="0;0;520;520;0;0"/></rect></clipPath><text x="28" y="118" class="sub" clip-path="url(#c2)">Python · TypeScript · Go · AI agents</text><clipPath id="c3"><rect x="0" y="92" height="36" width="0"><animate attributeName="width" dur="12.8s" repeatCount="indefinite" keyTimes="0;0.7500;0.8359;0.9961;1.0000;1" values="0;0;520;520;0;0"/></rect></clipPath><text x="28" y="118" class="sub" clip-path="url(#c3)">Open to AI / Full Stack roles</text>
-<rect x="18" y="100" width="3" height="22" rx="1.5" fill="#58a6ff" class="cur"/>
-<rect x="28" y="148" width="136" height="34" rx="17" fill="#3fb950" fill-opacity=".12" stroke="#3fb950" stroke-opacity=".5"/><text x="96.0" y="170" class="chip" text-anchor="middle"><tspan fill="#3fb950" font-weight="800">7</tspan> merged PRs</text>
-<rect x="174" y="148" width="150" height="34" rx="17" fill="#d29922" fill-opacity=".12" stroke="#d29922" stroke-opacity=".5"/><text x="249.0" y="170" class="chip" text-anchor="middle"><tspan fill="#d29922" font-weight="800">22</tspan> PRs in review</text>
-<rect x="334" y="148" width="158" height="34" rx="17" fill="#58a6ff" fill-opacity=".12" stroke="#58a6ff" stroke-opacity=".5"/><text x="413.0" y="170" class="chip" text-anchor="middle"><tspan fill="#58a6ff" font-weight="800">14</tspan> OSS projects</text>
+<g transform="translate(268,46) scale(0.95)"><g class="hat"><ellipse cx="0" cy="0" rx="27" ry="7" fill="#e9c46a" stroke="#b8892f" stroke-width="1.5"/><path d="M-14 0 C-15 -22 15 -22 14 0 Z" fill="#f1d27a" stroke="#b8892f" stroke-width="1.5"/><path d="M-14.3 -6 H14.3 L14.1 -1 H-14.1 Z" fill="#e63946"/></g></g>
+<clipPath id="c0"><rect x="0" y="96" height="34" width="520"><animate attributeName="width" dur="12.8s" repeatCount="indefinite" keyTimes="0;0.0000;0.0859;0.2461;0.2500;1" values="0;0;520;520;0;0"/></rect></clipPath><text x="28" y="120" class="sub" clip-path="url(#c0)">Full Stack &amp; AI Engineer</text><clipPath id="c1"><rect x="0" y="96" height="34" width="0"><animate attributeName="width" dur="12.8s" repeatCount="indefinite" keyTimes="0;0.2500;0.3359;0.4961;0.5000;1" values="0;0;520;520;0;0"/></rect></clipPath><text x="28" y="120" class="sub" clip-path="url(#c1)">Sailing through open-source bugs</text><clipPath id="c2"><rect x="0" y="96" height="34" width="0"><animate attributeName="width" dur="12.8s" repeatCount="indefinite" keyTimes="0;0.5000;0.5859;0.7461;0.7500;1" values="0;0;520;520;0;0"/></rect></clipPath><text x="28" y="120" class="sub" clip-path="url(#c2)">Python · TypeScript · Go · AI agents</text><clipPath id="c3"><rect x="0" y="96" height="34" width="0"><animate attributeName="width" dur="12.8s" repeatCount="indefinite" keyTimes="0;0.7500;0.8359;0.9961;1.0000;1" values="0;0;520;520;0;0"/></rect></clipPath><text x="28" y="120" class="sub" clip-path="url(#c3)">Open to AI / Full Stack roles</text>
+<rect x="18" y="102" width="3" height="22" rx="1.5" fill="#f4c95d" class="cur"/>
+<rect x="28" y="140" width="136" height="34" rx="17" fill="#3fb950" fill-opacity=".14" stroke="#3fb950" stroke-opacity=".55"/><text x="96.0" y="162" class="chip" text-anchor="middle"><tspan fill="#3fb950" font-weight="800">7</tspan> merged PRs</text>
+<rect x="174" y="140" width="150" height="34" rx="17" fill="#d29922" fill-opacity=".14" stroke="#d29922" stroke-opacity=".55"/><text x="249.0" y="162" class="chip" text-anchor="middle"><tspan fill="#d29922" font-weight="800">22</tspan> PRs in review</text>
+<rect x="334" y="140" width="158" height="34" rx="17" fill="#58a6ff" fill-opacity=".14" stroke="#58a6ff" stroke-opacity=".55"/><text x="413.0" y="162" class="chip" text-anchor="middle"><tspan fill="#58a6ff" font-weight="800">14</tspan> OSS projects</text>
 </svg>

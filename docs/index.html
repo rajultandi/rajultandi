@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rajul Tandi · Open-source voyage log</title>
+<meta name="description" content="Live open-source pull requests by Rajul Tandi, straight from GitHub.">
+<style>
+:root{--sea:#0b1a33;--sea2:#10233f;--line:#1f3b63;--gold:#f4c95d;--red:#e63946;--green:#3fb950;--amber:#d29922;--blue:#58a6ff;--ink:#e6edf3;--muted:#8b949e;--paper:#f1e2b8;--brown:#3b2a1a}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;color:var(--ink);background:linear-gradient(#050d1f,#0b1a33 55%,#0f2a52);min-height:100vh;overflow-x:hidden}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+.stars{position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(1.5px 1.5px at 10% 12%,#fff,transparent),radial-gradient(1px 1px at 25% 30%,#fff,transparent),radial-gradient(1.5px 1.5px at 40% 8%,#fff,transparent),radial-gradient(1px 1px at 55% 22%,#fff,transparent),radial-gradient(1.5px 1.5px at 70% 15%,#fff,transparent),radial-gradient(1px 1px at 85% 35%,#fff,transparent),radial-gradient(1.5px 1.5px at 93% 6%,#fff,transparent),radial-gradient(1px 1px at 18% 45%,#fff,transparent),radial-gradient(1px 1px at 62% 40%,#fff,transparent);animation:tw 4s ease-in-out infinite}
+@keyframes tw{50%{opacity:.5}}
+.moon{position:fixed;top:36px;right:8vw;width:44px;height:44px;border-radius:50%;box-shadow:12px -8px 0 0 #f6e7b0;filter:drop-shadow(0 0 18px #f6e7b088);pointer-events:none}
+.sea{position:fixed;left:0;right:0;bottom:0;height:120px;pointer-events:none;z-index:0}
+.wave{position:absolute;left:0;bottom:0;width:200%;height:100%;background-repeat:repeat-x;background-position:0 bottom;animation:drift linear infinite}
+@keyframes drift{to{transform:translateX(-50%)}}
+.ship{position:fixed;bottom:62px;left:0;width:110px;z-index:0;pointer-events:none;animation:voyage 38s linear infinite}
+.ship svg{display:block;animation:bob 3s ease-in-out infinite;transform-origin:center bottom}
+@keyframes voyage{from{transform:translateX(-140px)}to{transform:translateX(110vw)}}
+@keyframes bob{50%{transform:translateY(4px) rotate(-4deg)}}
+main{position:relative;z-index:1;max-width:860px;margin:0 auto;padding:40px 18px 180px}
+.hello{color:var(--gold);font-weight:700;letter-spacing:.5px;margin:0}
+h1{font-size:clamp(34px,7vw,56px);margin:4px 0 6px;font-weight:900;background:linear-gradient(90deg,var(--gold),#ff9f43,var(--red),var(--gold));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 8s linear infinite;display:flex;align-items:center;gap:14px}
+@keyframes shine{to{background-position:300% 0}}
+.hat{width:clamp(48px,8vw,70px);animation:hat 3s ease-in-out infinite;flex:none}
+@keyframes hat{50%{transform:rotate(-12deg) translateY(-4px)}}
+.typed{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:clamp(15px,3vw,20px);min-height:1.5em}
+.typed::after{content:"";display:inline-block;width:3px;height:1.1em;background:var(--gold);margin-left:3px;vertical-align:-3px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.poster{margin:28px 0 22px;background:var(--paper);color:var(--brown);border-radius:8px;padding:18px;box-shadow:0 18px 50px #0008;outline:3px solid #8a6a3a;outline-offset:-10px;animation:rise .7s ease-out both}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+.wanted{font-family:Georgia,'Times New Roman',serif;font-weight:900;letter-spacing:.3em;text-align:center;font-size:clamp(34px,8vw,60px);margin:4px 0 12px}
+.pbody{display:grid;grid-template-columns:160px 1fr;gap:20px;align-items:center}
+@media (max-width:560px){.pbody{grid-template-columns:1fr;justify-items:center;text-align:center}}
+.photo{width:160px;height:160px;border:4px solid var(--brown);border-radius:6px;object-fit:cover;background:#d9c38f}
+.pname{font-family:Georgia,serif;font-size:28px;font-weight:900;margin:0}
+.tag{font-size:12px;font-weight:800;letter-spacing:.12em;color:#6b4f2a;margin:4px 0 12px}
+.stats{display:flex;gap:26px;flex-wrap:wrap}
+@media (max-width:560px){.stats{justify-content:center}}
+.stat b{display:block;font-family:Georgia,serif;font-size:40px;line-height:1}
+.stat span{font-size:12px;font-weight:800;letter-spacing:.08em;color:#6b4f2a}
+.bar{height:12px;border-radius:6px;background:#d9a23a;margin:14px 0 8px;overflow:hidden}
+.bar i{display:block;height:100%;background:#2f7d32;border-radius:6px;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.status{font-size:12px;color:#6b4f2a;font-weight:700}
+.tabs{display:flex;gap:8px;margin:8px 0 14px;flex-wrap:wrap}
+.tabs button{font:inherit;font-weight:700;font-size:14px;color:var(--ink);background:var(--sea2);border:1px solid var(--line);border-radius:999px;padding:7px 14px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--gold);color:var(--brown);border-color:var(--gold)}
+.tabs button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.card{background:var(--sea2);border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:14px;padding:14px 16px;margin-bottom:12px;animation:rise .5s ease-out both}
+.card.m{border-color:#3fb95088;border-left-color:var(--green)}
+.card h3{margin:0 0 8px;font-size:17px}
+.pr{display:flex;gap:10px;align-items:baseline;padding:4px 0}
+.pill{flex:none;font-size:11px;font-weight:800;letter-spacing:.06em;border-radius:999px;padding:2px 9px;border:1px solid}
+.pill.m{color:var(--green);border-color:#3fb95099;background:#3fb95022}
+.pill.o{color:var(--amber);border-color:#d2992299;background:#d2992222}
+.num{font-family:ui-monospace,Consolas,monospace;color:var(--muted)}
+.title{color:#c9d1d9}
+footer{color:var(--muted);font-size:13px;text-align:center;margin-top:24px}
+.err{background:#e6394622;border:1px solid #e6394688;border-radius:10px;padding:10px 14px;margin-bottom:12px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="stars"></div><div class="moon"></div>
+<div id="root"></div>
+<script type="module">
+import React, { useEffect, useMemo, useState } from "https://esm.sh/react@18.3.1";
+import { createRoot } from "https://esm.sh/react-dom@18.3.1/client";
+import htm from "https://esm.sh/htm@3.1.1";
+const html = htm.bind(React.createElement);
+
+const LOGIN = "rajultandi";
+const NAME = "Rajul Tandi";
+const REFRESH_MS = 120000; // search API allows 10 unauthenticated calls a minute
+const LINES = ["Full Stack & AI Engineer", "Sailing through open-source bugs", "Python · TypeScript · Go · AI agents", "Open to AI / Full Stack roles"];
+
+const Hat = ({ cls }) => html`<svg class=${cls} viewBox="-30 -24 60 34" aria-hidden="true">
+  <ellipse cx="0" cy="0" rx="27" ry="7" fill="#e9c46a" stroke="#b8892f" stroke-width="1.5"/>
+  <path d="M-14 0 C-15 -22 15 -22 14 0 Z" fill="#f1d27a" stroke="#b8892f" stroke-width="1.5"/>
+  <path d="M-14.3 -6 H14.3 L14.1 -1 H-14.1 Z" fill="#e63946"/></svg>`;
+
+const Ship = () => html`<div class="ship"><svg viewBox="-4 -70 104 94" aria-hidden="true">
+  <path d="M0 0 H96 L82 20 H12 Z" fill="#7a4a24" stroke="#4a2c14" stroke-width="1.5"/>
+  <line x1="48" y1="0" x2="48" y2="-64" stroke="#4a2c14" stroke-width="3"/>
+  <path d="M50 -58 C78 -48 78 -14 50 -6 Z" fill="#f3ead3"/>
+  <path d="M46 -52 C24 -42 24 -16 46 -10 Z" fill="#e8dcc0"/>
+  <path d="M48 -64 l20 4 l-20 5 Z" fill="#e63946"/>
+  <g transform="translate(61,-28) scale(.36)"><ellipse rx="27" ry="7" fill="#e9c46a"/><path d="M-14 0 C-15 -22 15 -22 14 0 Z" fill="#f1d27a"/><path d="M-14.3 -6 H14.3 L14.1 -1 H-14.1 Z" fill="#e63946"/></g>
+</svg></div>`;
+
+const waveBg = (color, amp, period) => {
+  let d = `M0 40`;
+  for (let x = 0; x < period * 4; x += period) d += ` q${period / 4} ${-amp} ${period / 2} 0 t${period / 2} 0`;
+  d += ` V120 H0 Z`;
+  return `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' width='${period * 4}' height='120'><path d='${d}' fill='${color}'/></svg>`)}")`;
+};
+const Sea = () => html`<div class="sea" aria-hidden="true">
+  ${[["#1d4e8999", 8, 160, 18, 0], ["#16406fdd", 9, 200, 12, 18], ["#0e2f55", 6, 120, 8, 34]].map(([c, a, p, s, off]) =>
+    html`<div class="wave" key=${c} style=${{ backgroundImage: waveBg(c, a, p), animationDuration: s + "s", bottom: -off + "px" }}></div>`)}
+</div>`;
+
+function Typed() {
+  const [i, setI] = useState(0), [n, setN] = useState(0);
+  useEffect(() => {
+    const line = LINES[i];
+    const t = setTimeout(() => n < line.length ? setN(n + 1) : (setN(0), setI((i + 1) % LINES.length)), n < line.length ? 60 : 1600);
+    return () => clearTimeout(t);
+  }, [i, n]);
+  return html`<div class="typed" aria-label=${LINES.join(". ")}>${LINES[i].slice(0, n)}</div>`;
+}
+
+function CountUp({ value }) {
+  const [shown, setShown] = useState(0);
+  useEffect(() => {
+    let raf, start;
+    const from = shown;
+    const step = t => { start ??= t; const k = Math.min(1, (t - start) / 900); setShown(Math.round(from + (value - from) * k)); if (k < 1) raf = requestAnimationFrame(step); };
+    raf = requestAnimationFrame(step);
+    return () => cancelAnimationFrame(raf);
+  }, [value]);
+  return shown;
+}
+
+async function fetchPRs() {
+  const out = [];
+  for (let page = 1; page <= 3; page++) {
+    const q = encodeURIComponent(`is:pr author:${LOGIN} -user:${LOGIN}`);
+    const r = await fetch(`https://api.github.com/search/issues?q=${q}&per_page=100&page=${page}`, { headers: { Accept: "application/vnd.github+json" } });
+    if (!r.ok) throw new Error(r.status === 403 || r.status === 429 ? "GitHub rate limit hit, showing the last saved numbers" : `GitHub answered ${r.status}`);
+    const j = await r.json();
+    out.push(...j.items);
+    if (out.length >= j.total_count || j.items.length < 100) break;
+  }
+  return out
+    .map(p => ({ repo: p.repository_url.split("/repos/")[1], number: p.number, url: p.html_url,
+                 title: p.title.replace(/^\w+(\([^)]*\))?!?:\s*/, "").replace(/^./, c => c.toUpperCase()),
+                 merged: !!p.pull_request?.merged_at, open: p.state === "open" }))
+    .filter(p => p.merged || p.open); // closed without merging is left out
+}
+
+function App() {
+  const [prs, setPrs] = useState(() => JSON.parse(localStorage.getItem("prs") || "null"));
+  const [at, setAt] = useState(() => localStorage.getItem("prsAt"));
+  const [err, setErr] = useState(null);
+  const [tab, setTab] = useState("all");
+
+  useEffect(() => {
+    let alive = true;
+    const load = () => fetchPRs().then(p => {
+      if (!alive) return;
+      const now = new Date().toISOString();
+      setPrs(p); setAt(now); setErr(null);
+      localStorage.setItem("prs", JSON.stringify(p)); localStorage.setItem("prsAt", now);
+    }).catch(e => alive && setErr(e.message));
+    load();
+    const id = setInterval(load, REFRESH_MS);
+    const onVis = () => document.visibilityState === "visible" && load();
+    document.addEventListener("visibilitychange", onVis);
+    return () => { alive = false; clearInterval(id); document.removeEventListener("visibilitychange", onVis); };
+  }, []);
+
+  const groups = useMemo(() => {
+    const g = new Map();
+    for (const p of prs || []) (g.get(p.repo) || g.set(p.repo, []).get(p.repo)).push(p);
+    return [...g].map(([repo, ps]) => [repo, ps.sort((a, b) => b.merged - a.merged || b.number - a.number)])
+      .sort((a, b) => b[1].some(p => p.merged) - a[1].some(p => p.merged) || b[1].length - a[1].length);
+  }, [prs]);
+
+  const merged = (prs || []).filter(p => p.merged).length;
+  const open = (prs || []).length - merged;
+  const shown = groups.map(([r, ps]) => [r, ps.filter(p => tab === "all" || (tab === "merged") === p.merged)]).filter(([, ps]) => ps.length);
+
+  return html`
+  <${Sea}/><${Ship}/>
+  <main>
+    <p class="hello">Ahoy! I'm</p>
+    <h1>${NAME} <${Hat} cls="hat"/></h1>
+    <${Typed}/>
+    <section class="poster" aria-label="Open-source record">
+      <div class="wanted">WANTED</div>
+      <div class="pbody">
+        <img class="photo" src=${`https://github.com/${LOGIN}.png?size=320`} alt=${NAME}/>
+        <div>
+          <p class="pname">${NAME.toUpperCase()}</p>
+          <p class="tag">OPEN-SOURCE PIRATE · BOUNTY</p>
+          <div class="stats">
+            <div class="stat"><b style=${{ color: "#2f7d32" }}><${CountUp} value=${merged}/></b><span>MERGED</span></div>
+            <div class="stat"><b style=${{ color: "#a86a12" }}><${CountUp} value=${open}/></b><span>IN REVIEW</span></div>
+            <div class="stat"><b style=${{ color: "#1d4e89" }}><${CountUp} value=${groups.length}/></b><span>PROJECTS</span></div>
+          </div>
+          <div class="bar" role="img" aria-label=${`${merged} of ${merged + open} merged`}><i style=${{ width: merged + open ? (100 * merged / (merged + open)) + "%" : 0 }}></i></div>
+          <div class="status" aria-live="polite">${prs ? `Live from GitHub · checked ${at ? new Date(at).toLocaleTimeString() : ""}` : "Hoisting the sails…"}</div>
+        </div>
+      </div>
+    </section>
+    ${err && html`<div class="err" role="status">${err}</div>`}
+    <div class="tabs" role="group" aria-label="Filter pull requests">
+      ${[["all", "All"], ["merged", `Merged (${merged})`], ["open", `In review (${open})`]].map(([k, label]) =>
+        html`<button key=${k} aria-pressed=${tab === k} onClick=${() => setTab(k)}>${label}</button>`)}
+    </div>
+    ${shown.map(([repo, ps], i) => html`
+      <article key=${repo} class=${"card" + (ps.some(p => p.merged) ? " m" : "")} style=${{ animationDelay: i * 0.05 + "s" }}>
+        <h3><a href=${`https://github.com/${repo}`}>${repo}</a></h3>
+        ${ps.map(p => html`<div class="pr" key=${p.number}>
+          <span class=${"pill " + (p.merged ? "m" : "o")}>${p.merged ? "MERGED" : "IN REVIEW"}</span>
+          <a class="num" href=${p.url}>#${p.number}</a><span class="title">${p.title}</span></div>`)}
+      </article>`)}
+    <footer>Updates itself from the GitHub API every 2 minutes · <a href=${`https://github.com/${LOGIN}`}>github.com/${LOGIN}</a></footer>
+  </main>`;
+}
+
+createRoot(document.getElementById("root")).render(html`<${App}/>`);
+</script>
+</body>
+</html>
