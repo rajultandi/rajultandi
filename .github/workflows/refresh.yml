@@ -2,11 +2,14 @@ name: Refresh profile stats
 
 on:
   schedule:
-    - cron: "17 * * * *" # hourly
+    # GitHub delays and drops scheduled runs, so ask twice an hour; a run with no changes commits nothing
+    - cron: "17 * * * *"
+    - cron: "47 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [scripts/**, .github/workflows/refresh.yml]
+    # docs/*.pdf: the CV job pushes the new CV here when PRs change, so refresh the stats with it
+    paths: [scripts/**, .github/workflows/refresh.yml, docs/*.pdf]
 
 permissions:
   contents: write
