@@ -12,7 +12,7 @@ bundlers, formatters, API clients, CSS tooling and AI agent apps.
 <p align="center"><img src="assets/contributions.svg" alt="Open-source contributions: merged and in-review pull requests by project" width="520"></p>
 
 <!-- prs:start -->
-✅ **[14 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[30 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 21 projects. Every PR comes with a regression test. This section refreshes itself every hour.
+✅ **[15 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[29 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 21 projects. Every PR comes with a regression test. This section refreshes itself every hour.
 
 <details>
 <summary><b>Every pull request</b></summary>
@@ -25,11 +25,11 @@ bundlers, formatters, API clients, CSS tooling and AI agent apps.
 | [postcss/postcss](https://github.com/postcss/postcss) | ✅ [#2242](https://github.com/postcss/postcss/pull/2242) | Apply previous source maps when map.absolute is set |
 | [postcss/postcss](https://github.com/postcss/postcss) | 🟡 [#2245](https://github.com/postcss/postcss/pull/2245) | Use / in source map file name on Windows |
 | [postcss/postcss](https://github.com/postcss/postcss) | 🟡 [#2244](https://github.com/postcss/postcss/pull/2244) | Rebase previous source map sources in NoWorkResult |
+| [google/go-github](https://github.com/google/go-github) | ✅ [#4822](https://github.com/google/go-github/pull/4822) | Return a slice from GetOrganizationCustomPropertySchema |
 | [google/go-github](https://github.com/google/go-github) | ✅ [#4820](https://github.com/google/go-github/pull/4820) | Correct RepositoryCodeSecurityConfiguration status JSON tag |
 | [google/go-github](https://github.com/google/go-github) | ✅ [#4819](https://github.com/google/go-github/pull/4819) | Decode PackageVersion rubygems_metadata from package webhooks |
 | [google/go-github](https://github.com/google/go-github) | ✅ [#4818](https://github.com/google/go-github/pull/4818) | Correct CustomPatternBackfillScan pattern_name JSON tag |
 | [google/go-github](https://github.com/google/go-github) | ✅ [#4812](https://github.com/google/go-github/pull/4812) | Correct EnterpriseTeam members_url JSON tag |
-| [google/go-github](https://github.com/google/go-github) | 🟡 [#4822](https://github.com/google/go-github/pull/4822) | Return a slice from GetOrganizationCustomPropertySchema |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | ✅ [#7557](https://github.com/repowise-dev/repowise/pull/7557) | Run multi-token hook-bash commands through Git Bash on Windows |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | 🟡 [#7818](https://github.com/repowise-dev/repowise/pull/7818) | Keep a TS arrow function's return type in its signature |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | 🟡 [#7816](https://github.com/repowise-dev/repowise/pull/7816) | Keep a PHP method's declared return type in its signature |
