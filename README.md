@@ -12,7 +12,7 @@ bundlers, formatters, API clients, CSS tooling and AI agent apps.
 <p align="center"><img src="assets/contributions.svg" alt="Open-source contributions: merged and in-review pull requests by project" width="520"></p>
 
 <!-- prs:start -->
-✅ **[7 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[22 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 14 projects. Every PR comes with a regression test. This section refreshes itself every hour.
+✅ **[10 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[19 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 14 projects. Every PR comes with a regression test. This section refreshes itself every hour.
 
 <details>
 <summary><b>Every pull request</b></summary>
@@ -22,10 +22,10 @@ bundlers, formatters, API clients, CSS tooling and AI agent apps.
 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | ✅ [#9673](https://github.com/career-ops-hq/career-ops/pull/9673) | Drop Lever's lever-source[] tracking param from the job key |
 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | ✅ [#9418](https://github.com/career-ops-hq/career-ops/pull/9418) | Drop a group's closing bracket from the last skill token |
 | [postcss/postcss](https://github.com/postcss/postcss) | ✅ [#2242](https://github.com/postcss/postcss/pull/2242) | Apply previous source maps when map.absolute is set |
+| [google/go-github](https://github.com/google/go-github) | ✅ [#4820](https://github.com/google/go-github/pull/4820) | Correct RepositoryCodeSecurityConfiguration status JSON tag |
+| [google/go-github](https://github.com/google/go-github) | ✅ [#4819](https://github.com/google/go-github/pull/4819) | Decode PackageVersion rubygems_metadata from package webhooks |
+| [google/go-github](https://github.com/google/go-github) | ✅ [#4818](https://github.com/google/go-github/pull/4818) | Correct CustomPatternBackfillScan pattern_name JSON tag |
 | [google/go-github](https://github.com/google/go-github) | ✅ [#4812](https://github.com/google/go-github/pull/4812) | Correct EnterpriseTeam members_url JSON tag |
-| [google/go-github](https://github.com/google/go-github) | 🟡 [#4820](https://github.com/google/go-github/pull/4820) | Correct RepositoryCodeSecurityConfiguration status JSON tag |
-| [google/go-github](https://github.com/google/go-github) | 🟡 [#4819](https://github.com/google/go-github/pull/4819) | Decode PackageVersion rubygems_metadata from package webhooks |
-| [google/go-github](https://github.com/google/go-github) | 🟡 [#4818](https://github.com/google/go-github/pull/4818) | Correct CustomPatternBackfillScan pattern_name JSON tag |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | ✅ [#7557](https://github.com/repowise-dev/repowise/pull/7557) | Run multi-token hook-bash commands through Git Bash on Windows |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | 🟡 [#7818](https://github.com/repowise-dev/repowise/pull/7818) | Keep a TS arrow function's return type in its signature |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | 🟡 [#7816](https://github.com/repowise-dev/repowise/pull/7816) | Keep a PHP method's declared return type in its signature |
