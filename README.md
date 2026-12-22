@@ -12,40 +12,55 @@ bundlers, formatters, API clients, CSS tooling and AI agent apps.
 <p align="center"><img src="assets/contributions.svg" alt="Open-source contributions: merged and in-review pull requests by project" width="520"></p>
 
 <!-- prs:start -->
-✅ **[10 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[19 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 14 projects. Every PR comes with a regression test. This section refreshes itself every hour.
+✅ **[12 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[32 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 21 projects. Every PR comes with a regression test. This section refreshes itself every hour.
 
 <details>
 <summary><b>Every pull request</b></summary>
 
 | Project | PR | What it fixes |
 |---|---|---|
+| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | ✅ [#9737](https://github.com/career-ops-hq/career-ops/pull/9737) | Treat a block comment as whitespace so it can't join two tokens |
 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | ✅ [#9673](https://github.com/career-ops-hq/career-ops/pull/9673) | Drop Lever's lever-source[] tracking param from the job key |
 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | ✅ [#9418](https://github.com/career-ops-hq/career-ops/pull/9418) | Drop a group's closing bracket from the last skill token |
 | [postcss/postcss](https://github.com/postcss/postcss) | ✅ [#2242](https://github.com/postcss/postcss/pull/2242) | Apply previous source maps when map.absolute is set |
+| [postcss/postcss](https://github.com/postcss/postcss) | 🟡 [#2245](https://github.com/postcss/postcss/pull/2245) | Use / in source map file name on Windows |
+| [postcss/postcss](https://github.com/postcss/postcss) | 🟡 [#2244](https://github.com/postcss/postcss/pull/2244) | Rebase previous source map sources in NoWorkResult |
 | [google/go-github](https://github.com/google/go-github) | ✅ [#4820](https://github.com/google/go-github/pull/4820) | Correct RepositoryCodeSecurityConfiguration status JSON tag |
 | [google/go-github](https://github.com/google/go-github) | ✅ [#4819](https://github.com/google/go-github/pull/4819) | Decode PackageVersion rubygems_metadata from package webhooks |
 | [google/go-github](https://github.com/google/go-github) | ✅ [#4818](https://github.com/google/go-github/pull/4818) | Correct CustomPatternBackfillScan pattern_name JSON tag |
 | [google/go-github](https://github.com/google/go-github) | ✅ [#4812](https://github.com/google/go-github/pull/4812) | Correct EnterpriseTeam members_url JSON tag |
+| [google/go-github](https://github.com/google/go-github) | 🟡 [#4822](https://github.com/google/go-github/pull/4822) | Return a slice from GetOrganizationCustomPropertySchema |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | ✅ [#7557](https://github.com/repowise-dev/repowise/pull/7557) | Run multi-token hook-bash commands through Git Bash on Windows |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | 🟡 [#7818](https://github.com/repowise-dev/repowise/pull/7818) | Keep a TS arrow function's return type in its signature |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | 🟡 [#7816](https://github.com/repowise-dev/repowise/pull/7816) | Keep a PHP method's declared return type in its signature |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | 🟡 [#7585](https://github.com/repowise-dev/repowise/pull/7585) | Don't offer Extract Helper for a run of annotated JPA fields |
 | [react/metro](https://github.com/react/metro) | ✅ [#2495](https://github.com/react/metro/pull/2495) | Inline requires: Treat class bodies as branches when memoizing |
 | [react/metro](https://github.com/react/metro) | ✅ [#2465](https://github.com/react/metro/pull/2465) | Support module string names in imports in importExportPlugin |
+| [react/metro](https://github.com/react/metro) | 🟡 [#2512](https://github.com/react/metro/pull/2512) | Don't revive an HMR client group whose last client disconnected during an update |
 | [react/metro](https://github.com/react/metro) | 🟡 [#2464](https://github.com/react/metro/pull/2464) | Keep functions declared in a block that are used outside it when folding constants |
 | [react/metro](https://github.com/react/metro) | 🟡 [#2463](https://github.com/react/metro/pull/2463) | Skip &lt;svg> tags inside XML comments when reading SVG asset size |
+| [slack-go/slack](https://github.com/slack-go/slack) | ✅ [#1799](https://github.com/slack-go/slack/pull/1799) | Decode inline image expansion prefs |
+| [slack-go/slack](https://github.com/slack-go/slack) | 🟡 [#1798](https://github.com/slack-go/slack/pull/1798) | Decode recording notetaking |
 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 🟡 [#26477](https://github.com/paperclipai/paperclip/pull/26477) | Keep the side panel tab scroll when leaving it through the launcher |
 | [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | 🟡 [#884](https://github.com/KnowifyLab/Understand-Anything/pull/884) | Skip lines inside multi-line TOML values when finding section headers |
 | [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | 🟡 [#975](https://github.com/ai-job-search-dev/ai-job-search/pull/975) | Hide content-visibility:hidden, filter:opacity(0) and overflow:clip boxes (part of #785) |
 | [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | 🟡 [#971](https://github.com/ai-job-search-dev/ai-job-search/pull/971) | Hide text in its background's colour (part of #785) |
 | [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | 🟡 [#7570](https://github.com/pipecat-ai/pipecat/pull/7570) | Drop binary messages that aren't UTF-8 in the RTVI client instead of disconnecting |
+| [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix) | 🟡 [#19048](https://github.com/Arize-ai/phoenix/pull/19048) | Fill F_STRING prompt variables in one pass in the TypeScript client |
+| [beautifier/js-beautify](https://github.com/beautifier/js-beautify) | 🟡 [#2603](https://github.com/beautifier/js-beautify/pull/2603) | Don't add an empty line before a selector list or comment that opens a CSS block |
 | [microsoft/typespec](https://github.com/microsoft/typespec) | 🟡 [#12885](https://github.com/microsoft/typespec/pull/12885) | Fix blank line and extra indent for a union used as a decorator argument |
 | [microsoft/typespec](https://github.com/microsoft/typespec) | 🟡 [#12884](https://github.com/microsoft/typespec/pull/12884) | Fix formatter crash for comments between a member name and its value |
-| [slack-go/slack](https://github.com/slack-go/slack) | 🟡 [#1798](https://github.com/slack-go/slack/pull/1798) | Decode recording notetaking |
+| [eslint-stylistic/eslint-stylistic](https://github.com/eslint-stylistic/eslint-stylistic) | 🟡 [#1387](https://github.com/eslint-stylistic/eslint-stylistic/pull/1387) | Don't insert a delimiter after the opening brace of TS members |
 | [docling-project/docling-serve](https://github.com/docling-project/docling-serve) | 🟡 [#850](https://github.com/docling-project/docling-serve/pull/850) | Keep Remove file from opening the file picker on Enter or Space |
 | [docling-project/docling-serve](https://github.com/docling-project/docling-serve) | 🟡 [#849](https://github.com/docling-project/docling-serve/pull/849) | Send option values literally in the copied curl command |
 | [docling-project/docling-serve](https://github.com/docling-project/docling-serve) | 🟡 [#848](https://github.com/docling-project/docling-serve/pull/848) | Quote file names with commas or semicolons in the copied curl command |
+| [Arize-ai/openinference](https://github.com/Arize-ai/openinference) | 🟡 [#4868](https://github.com/Arize-ai/openinference/pull/4868) | Record name and input of custom tool calls in chat completions |
+| [honojs/middleware](https://github.com/honojs/middleware) | 🟡 [#2379](https://github.com/honojs/middleware/pull/2379) | Read GET parameters that contain a literal question mark |
+| [llm-d/llm-d-inference-sim](https://github.com/llm-d/llm-d-inference-sim) | 🟡 [#1112](https://github.com/llm-d/llm-d-inference-sim/pull/1112) | Report max_model_len as null for LoRA adapters |
 | [llm-d/llm-d-inference-sim](https://github.com/llm-d/llm-d-inference-sim) | 🟡 [#1102](https://github.com/llm-d/llm-d-inference-sim/pull/1102) | Return vLLM's success message on adapter load and unload |
+| [awslabs/stickler](https://github.com/awslabs/stickler) | 🟡 [#765](https://github.com/awslabs/stickler/pull/765) | Score a NumPy scalar as its Python value |
+| [syntax-tree/mdast-util-directive](https://github.com/syntax-tree/mdast-util-directive) | 🟡 [#25](https://github.com/syntax-tree/mdast-util-directive/pull/25) | Fix escaping of labels of leaf and container directives |
+| [syntax-tree/mdast-util-directive](https://github.com/syntax-tree/mdast-util-directive) | 🟡 [#24](https://github.com/syntax-tree/mdast-util-directive/pull/24) | Fix escaping of colons after escaped characters |
 | [aixolotl/microsoft-planner-mcp](https://github.com/aixolotl/microsoft-planner-mcp) | 🟡 [#99](https://github.com/aixolotl/microsoft-planner-mcp/pull/99) | A task filter with a doubled quote in a string drops the rest of the filter |
 | [aixolotl/microsoft-planner-mcp](https://github.com/aixolotl/microsoft-planner-mcp) | 🟡 [#98](https://github.com/aixolotl/microsoft-planner-mcp/pull/98) | A task filter with parentheses raises instead of filtering |
 
