@@ -12,7 +12,7 @@ bundlers, formatters, API clients, CSS tooling and AI agent apps.
 <p align="center"><img src="assets/contributions.svg" alt="Open-source contributions: merged and in-review pull requests by project" width="520"></p>
 
 <!-- prs:start -->
-✅ **[12 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[32 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 21 projects. Every PR comes with a regression test. This section refreshes itself every hour.
+✅ **[14 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[30 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 21 projects. Every PR comes with a regression test. This section refreshes itself every hour.
 
 <details>
 <summary><b>Every pull request</b></summary>
@@ -34,13 +34,15 @@ bundlers, formatters, API clients, CSS tooling and AI agent apps.
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | 🟡 [#7818](https://github.com/repowise-dev/repowise/pull/7818) | Keep a TS arrow function's return type in its signature |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | 🟡 [#7816](https://github.com/repowise-dev/repowise/pull/7816) | Keep a PHP method's declared return type in its signature |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | 🟡 [#7585](https://github.com/repowise-dev/repowise/pull/7585) | Don't offer Extract Helper for a run of annotated JPA fields |
+| [microsoft/typespec](https://github.com/microsoft/typespec) | ✅ [#12885](https://github.com/microsoft/typespec/pull/12885) | Fix blank line and extra indent for a union used as a decorator argument |
+| [microsoft/typespec](https://github.com/microsoft/typespec) | 🟡 [#12884](https://github.com/microsoft/typespec/pull/12884) | Fix formatter crash for comments between a member name and its value |
 | [react/metro](https://github.com/react/metro) | ✅ [#2495](https://github.com/react/metro/pull/2495) | Inline requires: Treat class bodies as branches when memoizing |
 | [react/metro](https://github.com/react/metro) | ✅ [#2465](https://github.com/react/metro/pull/2465) | Support module string names in imports in importExportPlugin |
 | [react/metro](https://github.com/react/metro) | 🟡 [#2512](https://github.com/react/metro/pull/2512) | Don't revive an HMR client group whose last client disconnected during an update |
 | [react/metro](https://github.com/react/metro) | 🟡 [#2464](https://github.com/react/metro/pull/2464) | Keep functions declared in a block that are used outside it when folding constants |
 | [react/metro](https://github.com/react/metro) | 🟡 [#2463](https://github.com/react/metro/pull/2463) | Skip &lt;svg> tags inside XML comments when reading SVG asset size |
 | [slack-go/slack](https://github.com/slack-go/slack) | ✅ [#1799](https://github.com/slack-go/slack/pull/1799) | Decode inline image expansion prefs |
-| [slack-go/slack](https://github.com/slack-go/slack) | 🟡 [#1798](https://github.com/slack-go/slack/pull/1798) | Decode recording notetaking |
+| [slack-go/slack](https://github.com/slack-go/slack) | ✅ [#1798](https://github.com/slack-go/slack/pull/1798) | Decode recording notetaking |
 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 🟡 [#26477](https://github.com/paperclipai/paperclip/pull/26477) | Keep the side panel tab scroll when leaving it through the launcher |
 | [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | 🟡 [#884](https://github.com/KnowifyLab/Understand-Anything/pull/884) | Skip lines inside multi-line TOML values when finding section headers |
 | [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | 🟡 [#975](https://github.com/ai-job-search-dev/ai-job-search/pull/975) | Hide content-visibility:hidden, filter:opacity(0) and overflow:clip boxes (part of #785) |
@@ -48,8 +50,6 @@ bundlers, formatters, API clients, CSS tooling and AI agent apps.
 | [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | 🟡 [#7570](https://github.com/pipecat-ai/pipecat/pull/7570) | Drop binary messages that aren't UTF-8 in the RTVI client instead of disconnecting |
 | [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix) | 🟡 [#19048](https://github.com/Arize-ai/phoenix/pull/19048) | Fill F_STRING prompt variables in one pass in the TypeScript client |
 | [beautifier/js-beautify](https://github.com/beautifier/js-beautify) | 🟡 [#2603](https://github.com/beautifier/js-beautify/pull/2603) | Don't add an empty line before a selector list or comment that opens a CSS block |
-| [microsoft/typespec](https://github.com/microsoft/typespec) | 🟡 [#12885](https://github.com/microsoft/typespec/pull/12885) | Fix blank line and extra indent for a union used as a decorator argument |
-| [microsoft/typespec](https://github.com/microsoft/typespec) | 🟡 [#12884](https://github.com/microsoft/typespec/pull/12884) | Fix formatter crash for comments between a member name and its value |
 | [eslint-stylistic/eslint-stylistic](https://github.com/eslint-stylistic/eslint-stylistic) | 🟡 [#1387](https://github.com/eslint-stylistic/eslint-stylistic/pull/1387) | Don't insert a delimiter after the opening brace of TS members |
 | [docling-project/docling-serve](https://github.com/docling-project/docling-serve) | 🟡 [#850](https://github.com/docling-project/docling-serve/pull/850) | Keep Remove file from opening the file picker on Enter or Space |
 | [docling-project/docling-serve](https://github.com/docling-project/docling-serve) | 🟡 [#849](https://github.com/docling-project/docling-serve/pull/849) | Send option values literally in the copied curl command |
