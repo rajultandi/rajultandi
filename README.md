@@ -1,9 +1,13 @@
 <p align="center"><img src="assets/header.svg" alt="Hi, I'm Rajul Tandi: Full Stack & AI Engineer" width="520"></p>
 
-<p align="center"><b>Full Stack & AI Engineer</b> · B.Tech CS, LNCT Bhopal (2026)<br>Bhopal, India · open to relocation and remote</p>
+**AI & Full Stack engineer in Bhopal.** I build developer tools around AI coding agents, and I fix bugs upstream in the open-source tools I use.
 
-I build developer tools around AI coding agents, and I fix bugs upstream in the open-source tools I use:
-bundlers, formatters, API clients, CSS tooling and AI agent apps.
+- 🌍 **Merged pull requests** in Google's go-github, Meta's Metro, Microsoft TypeSpec, PostCSS, Hono, slack-go, llm-d and more
+- 🤖 **AI infrastructure**: vLLM-compatible LoRA responses in the llm-d inference simulator, with fixes in review for Pipecat, Arize Phoenix and OpenInference
+- 🛠️ **Working in** Python, TypeScript and Go
+- 🎓 **B.Tech Computer Science**, LNCT Bhopal (2026)
+- 💼 **Open to AI, GenAI and Full Stack Engineer roles**, remote or relocation, available immediately
+- 📫 [rajultandi@gmail.com](mailto:rajultandi@gmail.com) · [LinkedIn](https://www.linkedin.com/in/rajultandi/) · [CV (PDF)](https://rajultandi.github.io/rajultandi/Rajul_Tandi_CV.pdf)
 
 ### 🌍 Open source
 
@@ -12,7 +16,7 @@ bundlers, formatters, API clients, CSS tooling and AI agent apps.
 <p align="center"><img src="assets/contributions.svg" alt="Open-source contributions: merged and in-review pull requests by project" width="520"></p>
 
 <!-- prs:start -->
-✅ **[20 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[24 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 21 projects. Every PR comes with a regression test. This section refreshes itself every hour.
+✅ **[20 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[24 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 21 projects. Every merged PR comes with a regression test. This section refreshes itself every hour.
 
 <details>
 <summary><b>Every pull request</b></summary>
@@ -85,6 +89,7 @@ bundlers, formatters, API clients, CSS tooling and AI agent apps.
 **Resume-as-code pipeline**: one master CV in YAML, rendered into tailored PDFs per application
 - Python build script that deep-merges per-role overrides and filters sections by tag (RenderCV / Typst)
 - Reproducible builds with Docker Compose and `uv` lockfiles
+- A GitHub Action keeps the open-source section in step with my pull requests, fits it to one page and publishes the PDF
 
 ### 🛠️ Tech I work with
 

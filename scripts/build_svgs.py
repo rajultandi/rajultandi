@@ -274,7 +274,7 @@ def readme_section(items, repos):
     merged = sum(p["state"] == "merged" for p in items)
     out = [f"✅ **[{merged} merged]({SEARCH.format(LOGIN, 'merged')})** · "
            f"🟡 **[{len(items) - merged} in review]({SEARCH.format(LOGIN, 'open')})** across {len(repos)} projects. "
-           "Every PR comes with a regression test. This section refreshes itself every hour.",
+           "Every merged PR comes with a regression test. This section refreshes itself every hour.",
            "", "<details>", "<summary><b>Every pull request</b></summary>", "",
            "| Project | PR | What it fixes |", "|---|---|---|"]
     for repo, ps, _ in repos:
