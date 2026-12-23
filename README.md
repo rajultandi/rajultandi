@@ -12,7 +12,7 @@ bundlers, formatters, API clients, CSS tooling and AI agent apps.
 <p align="center"><img src="assets/contributions.svg" alt="Open-source contributions: merged and in-review pull requests by project" width="520"></p>
 
 <!-- prs:start -->
-✅ **[19 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[25 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 21 projects. Every PR comes with a regression test. This section refreshes itself every hour.
+✅ **[20 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[24 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 21 projects. Every PR comes with a regression test. This section refreshes itself every hour.
 
 <details>
 <summary><b>Every pull request</b></summary>
@@ -37,9 +37,9 @@ bundlers, formatters, API clients, CSS tooling and AI agent apps.
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | 🟡 [#7585](https://github.com/repowise-dev/repowise/pull/7585) | Don't offer Extract Helper for a run of annotated JPA fields |
 | [microsoft/typespec](https://github.com/microsoft/typespec) | ✅ [#12885](https://github.com/microsoft/typespec/pull/12885) | Fix blank line and extra indent for a union used as a decorator argument |
 | [microsoft/typespec](https://github.com/microsoft/typespec) | 🟡 [#12884](https://github.com/microsoft/typespec/pull/12884) | Fix formatter crash for comments between a member name and its value |
+| [react/metro](https://github.com/react/metro) | ✅ [#2512](https://github.com/react/metro/pull/2512) | Don't revive an HMR client group whose last client disconnected during an update |
 | [react/metro](https://github.com/react/metro) | ✅ [#2495](https://github.com/react/metro/pull/2495) | Inline requires: Treat class bodies as branches when memoizing |
 | [react/metro](https://github.com/react/metro) | ✅ [#2465](https://github.com/react/metro/pull/2465) | Support module string names in imports in importExportPlugin |
-| [react/metro](https://github.com/react/metro) | 🟡 [#2512](https://github.com/react/metro/pull/2512) | Don't revive an HMR client group whose last client disconnected during an update |
 | [react/metro](https://github.com/react/metro) | 🟡 [#2464](https://github.com/react/metro/pull/2464) | Keep functions declared in a block that are used outside it when folding constants |
 | [react/metro](https://github.com/react/metro) | 🟡 [#2463](https://github.com/react/metro/pull/2463) | Skip &lt;svg> tags inside XML comments when reading SVG asset size |
 | [slack-go/slack](https://github.com/slack-go/slack) | ✅ [#1799](https://github.com/slack-go/slack/pull/1799) | Decode inline image expansion prefs |
