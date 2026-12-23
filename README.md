@@ -12,7 +12,7 @@ bundlers, formatters, API clients, CSS tooling and AI agent apps.
 <p align="center"><img src="assets/contributions.svg" alt="Open-source contributions: merged and in-review pull requests by project" width="520"></p>
 
 <!-- prs:start -->
-✅ **[15 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[29 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 21 projects. Every PR comes with a regression test. This section refreshes itself every hour.
+✅ **[19 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[25 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 21 projects. Every PR comes with a regression test. This section refreshes itself every hour.
 
 <details>
 <summary><b>Every pull request</b></summary>
@@ -30,6 +30,7 @@ bundlers, formatters, API clients, CSS tooling and AI agent apps.
 | [google/go-github](https://github.com/google/go-github) | ✅ [#4819](https://github.com/google/go-github/pull/4819) | Decode PackageVersion rubygems_metadata from package webhooks |
 | [google/go-github](https://github.com/google/go-github) | ✅ [#4818](https://github.com/google/go-github/pull/4818) | Correct CustomPatternBackfillScan pattern_name JSON tag |
 | [google/go-github](https://github.com/google/go-github) | ✅ [#4812](https://github.com/google/go-github/pull/4812) | Correct EnterpriseTeam members_url JSON tag |
+| [beautifier/js-beautify](https://github.com/beautifier/js-beautify) | ✅ [#2603](https://github.com/beautifier/js-beautify/pull/2603) | Don't add an empty line before a selector list or comment that opens a CSS block |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | ✅ [#7557](https://github.com/repowise-dev/repowise/pull/7557) | Run multi-token hook-bash commands through Git Bash on Windows |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | 🟡 [#7818](https://github.com/repowise-dev/repowise/pull/7818) | Keep a TS arrow function's return type in its signature |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | 🟡 [#7816](https://github.com/repowise-dev/repowise/pull/7816) | Keep a PHP method's declared return type in its signature |
@@ -43,21 +44,20 @@ bundlers, formatters, API clients, CSS tooling and AI agent apps.
 | [react/metro](https://github.com/react/metro) | 🟡 [#2463](https://github.com/react/metro/pull/2463) | Skip &lt;svg> tags inside XML comments when reading SVG asset size |
 | [slack-go/slack](https://github.com/slack-go/slack) | ✅ [#1799](https://github.com/slack-go/slack/pull/1799) | Decode inline image expansion prefs |
 | [slack-go/slack](https://github.com/slack-go/slack) | ✅ [#1798](https://github.com/slack-go/slack/pull/1798) | Decode recording notetaking |
+| [eslint-stylistic/eslint-stylistic](https://github.com/eslint-stylistic/eslint-stylistic) | ✅ [#1387](https://github.com/eslint-stylistic/eslint-stylistic/pull/1387) | Don't insert a delimiter after the opening brace of TS members |
+| [honojs/middleware](https://github.com/honojs/middleware) | ✅ [#2379](https://github.com/honojs/middleware/pull/2379) | Read GET parameters that contain a literal question mark |
+| [llm-d/llm-d-inference-sim](https://github.com/llm-d/llm-d-inference-sim) | ✅ [#1102](https://github.com/llm-d/llm-d-inference-sim/pull/1102) | Return vLLM's success message on adapter load and unload |
+| [llm-d/llm-d-inference-sim](https://github.com/llm-d/llm-d-inference-sim) | 🟡 [#1112](https://github.com/llm-d/llm-d-inference-sim/pull/1112) | Report max_model_len as null for LoRA adapters |
 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 🟡 [#26477](https://github.com/paperclipai/paperclip/pull/26477) | Keep the side panel tab scroll when leaving it through the launcher |
 | [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | 🟡 [#884](https://github.com/KnowifyLab/Understand-Anything/pull/884) | Skip lines inside multi-line TOML values when finding section headers |
 | [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | 🟡 [#975](https://github.com/ai-job-search-dev/ai-job-search/pull/975) | Hide content-visibility:hidden, filter:opacity(0) and overflow:clip boxes (part of #785) |
 | [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | 🟡 [#971](https://github.com/ai-job-search-dev/ai-job-search/pull/971) | Hide text in its background's colour (part of #785) |
 | [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | 🟡 [#7570](https://github.com/pipecat-ai/pipecat/pull/7570) | Drop binary messages that aren't UTF-8 in the RTVI client instead of disconnecting |
 | [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix) | 🟡 [#19048](https://github.com/Arize-ai/phoenix/pull/19048) | Fill F_STRING prompt variables in one pass in the TypeScript client |
-| [beautifier/js-beautify](https://github.com/beautifier/js-beautify) | 🟡 [#2603](https://github.com/beautifier/js-beautify/pull/2603) | Don't add an empty line before a selector list or comment that opens a CSS block |
-| [eslint-stylistic/eslint-stylistic](https://github.com/eslint-stylistic/eslint-stylistic) | 🟡 [#1387](https://github.com/eslint-stylistic/eslint-stylistic/pull/1387) | Don't insert a delimiter after the opening brace of TS members |
 | [docling-project/docling-serve](https://github.com/docling-project/docling-serve) | 🟡 [#850](https://github.com/docling-project/docling-serve/pull/850) | Keep Remove file from opening the file picker on Enter or Space |
 | [docling-project/docling-serve](https://github.com/docling-project/docling-serve) | 🟡 [#849](https://github.com/docling-project/docling-serve/pull/849) | Send option values literally in the copied curl command |
 | [docling-project/docling-serve](https://github.com/docling-project/docling-serve) | 🟡 [#848](https://github.com/docling-project/docling-serve/pull/848) | Quote file names with commas or semicolons in the copied curl command |
 | [Arize-ai/openinference](https://github.com/Arize-ai/openinference) | 🟡 [#4868](https://github.com/Arize-ai/openinference/pull/4868) | Record name and input of custom tool calls in chat completions |
-| [honojs/middleware](https://github.com/honojs/middleware) | 🟡 [#2379](https://github.com/honojs/middleware/pull/2379) | Read GET parameters that contain a literal question mark |
-| [llm-d/llm-d-inference-sim](https://github.com/llm-d/llm-d-inference-sim) | 🟡 [#1112](https://github.com/llm-d/llm-d-inference-sim/pull/1112) | Report max_model_len as null for LoRA adapters |
-| [llm-d/llm-d-inference-sim](https://github.com/llm-d/llm-d-inference-sim) | 🟡 [#1102](https://github.com/llm-d/llm-d-inference-sim/pull/1102) | Return vLLM's success message on adapter load and unload |
 | [awslabs/stickler](https://github.com/awslabs/stickler) | 🟡 [#765](https://github.com/awslabs/stickler/pull/765) | Score a NumPy scalar as its Python value |
 | [syntax-tree/mdast-util-directive](https://github.com/syntax-tree/mdast-util-directive) | 🟡 [#25](https://github.com/syntax-tree/mdast-util-directive/pull/25) | Fix escaping of labels of leaf and container directives |
 | [syntax-tree/mdast-util-directive](https://github.com/syntax-tree/mdast-util-directive) | 🟡 [#24](https://github.com/syntax-tree/mdast-util-directive/pull/24) | Fix escaping of colons after escaped characters |
