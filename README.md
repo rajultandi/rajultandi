@@ -16,7 +16,7 @@
 <p align="center"><img src="assets/contributions.svg" alt="Open-source contributions: merged and in-review pull requests by project" width="520"></p>
 
 <!-- prs:start -->
-✅ **[20 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[24 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 21 projects. Every merged PR comes with a regression test. This section refreshes itself every hour.
+✅ **[20 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[23 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 21 projects. Every merged PR comes with a regression test. This section refreshes itself every hour.
 
 <details>
 <summary><b>Every pull request</b></summary>
@@ -27,7 +27,6 @@
 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | ✅ [#9673](https://github.com/career-ops-hq/career-ops/pull/9673) | Drop Lever's lever-source[] tracking param from the job key |
 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | ✅ [#9418](https://github.com/career-ops-hq/career-ops/pull/9418) | Drop a group's closing bracket from the last skill token |
 | [postcss/postcss](https://github.com/postcss/postcss) | ✅ [#2242](https://github.com/postcss/postcss/pull/2242) | Apply previous source maps when map.absolute is set |
-| [postcss/postcss](https://github.com/postcss/postcss) | 🟡 [#2245](https://github.com/postcss/postcss/pull/2245) | Use / in source map file name on Windows |
 | [postcss/postcss](https://github.com/postcss/postcss) | 🟡 [#2244](https://github.com/postcss/postcss/pull/2244) | Rebase previous source map sources in NoWorkResult |
 | [google/go-github](https://github.com/google/go-github) | ✅ [#4822](https://github.com/google/go-github/pull/4822) | Return a slice from GetOrganizationCustomPropertySchema |
 | [google/go-github](https://github.com/google/go-github) | ✅ [#4820](https://github.com/google/go-github/pull/4820) | Correct RepositoryCodeSecurityConfiguration status JSON tag |
