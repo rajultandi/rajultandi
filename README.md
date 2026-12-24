@@ -16,7 +16,7 @@
 <p align="center"><img src="assets/contributions.svg" alt="Open-source contributions: merged and in-review pull requests by project" width="520"></p>
 
 <!-- prs:start -->
-✅ **[23 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[20 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 21 projects. Every merged PR comes with a regression test. This section refreshes itself every hour.
+✅ **[23 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[24 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 21 projects. Every merged PR comes with a regression test. This section refreshes itself every hour.
 
 <details>
 <summary><b>Every pull request</b></summary>
@@ -36,7 +36,9 @@
 | [google/go-github](https://github.com/google/go-github) | ✅ [#4819](https://github.com/google/go-github/pull/4819) | Decode PackageVersion rubygems_metadata from package webhooks |
 | [google/go-github](https://github.com/google/go-github) | ✅ [#4818](https://github.com/google/go-github/pull/4818) | Correct CustomPatternBackfillScan pattern_name JSON tag |
 | [google/go-github](https://github.com/google/go-github) | ✅ [#4812](https://github.com/google/go-github/pull/4812) | Correct EnterpriseTeam members_url JSON tag |
+| [google/go-github](https://github.com/google/go-github) | 🟡 [#4839](https://github.com/google/go-github/pull/4839) | Decode label, milestone and repository edits |
 | [beautifier/js-beautify](https://github.com/beautifier/js-beautify) | ✅ [#2603](https://github.com/beautifier/js-beautify/pull/2603) | Don't add an empty line before a selector list or comment that opens a CSS block |
+| [beautifier/js-beautify](https://github.com/beautifier/js-beautify) | 🟡 [#2649](https://github.com/beautifier/js-beautify/pull/2649) | Format CSS declarations that come after a nested block |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | ✅ [#7557](https://github.com/repowise-dev/repowise/pull/7557) | Run multi-token hook-bash commands through Git Bash on Windows |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | 🟡 [#7818](https://github.com/repowise-dev/repowise/pull/7818) | Keep a TS arrow function's return type in its signature |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | 🟡 [#7816](https://github.com/repowise-dev/repowise/pull/7816) | Keep a PHP method's declared return type in its signature |
@@ -46,10 +48,12 @@
 | [react/metro](https://github.com/react/metro) | ✅ [#2512](https://github.com/react/metro/pull/2512) | Don't revive an HMR client group whose last client disconnected during an update |
 | [react/metro](https://github.com/react/metro) | ✅ [#2495](https://github.com/react/metro/pull/2495) | Inline requires: Treat class bodies as branches when memoizing |
 | [react/metro](https://github.com/react/metro) | ✅ [#2465](https://github.com/react/metro/pull/2465) | Support module string names in imports in importExportPlugin |
+| [react/metro](https://github.com/react/metro) | 🟡 [#2532](https://github.com/react/metro/pull/2532) | Match every file when a require.context filter has the g or y flag |
 | [react/metro](https://github.com/react/metro) | 🟡 [#2464](https://github.com/react/metro/pull/2464) | Keep functions declared in a block that are used outside it when folding constants |
 | [react/metro](https://github.com/react/metro) | 🟡 [#2463](https://github.com/react/metro/pull/2463) | Skip &lt;svg> tags inside XML comments when reading SVG asset size |
 | [slack-go/slack](https://github.com/slack-go/slack) | ✅ [#1799](https://github.com/slack-go/slack/pull/1799) | Decode inline image expansion prefs |
 | [slack-go/slack](https://github.com/slack-go/slack) | ✅ [#1798](https://github.com/slack-go/slack/pull/1798) | Decode recording notetaking |
+| [slack-go/slack](https://github.com/slack-go/slack) | 🟡 [#1804](https://github.com/slack-go/slack/pull/1804) | Decode the item in star events |
 | [eslint-stylistic/eslint-stylistic](https://github.com/eslint-stylistic/eslint-stylistic) | ✅ [#1387](https://github.com/eslint-stylistic/eslint-stylistic/pull/1387) | Don't insert a delimiter after the opening brace of TS members |
 | [honojs/middleware](https://github.com/honojs/middleware) | ✅ [#2379](https://github.com/honojs/middleware/pull/2379) | Read GET parameters that contain a literal question mark |
 | [llm-d/llm-d-inference-sim](https://github.com/llm-d/llm-d-inference-sim) | ✅ [#1112](https://github.com/llm-d/llm-d-inference-sim/pull/1112) | Report max_model_len as null for LoRA adapters |
