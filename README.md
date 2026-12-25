@@ -16,7 +16,7 @@
 <p align="center"><img src="assets/contributions.svg" alt="Open-source contributions: merged and in-review pull requests by project" width="520"></p>
 
 <!-- prs:start -->
-✅ **[29 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[37 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 27 projects. Every merged PR comes with a regression test. This section refreshes itself every hour.
+✅ **[29 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[42 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 32 projects. Every merged PR comes with a regression test. This section refreshes itself every hour.
 
 <details>
 <summary><b>Every pull request</b></summary>
@@ -71,7 +71,9 @@
 | [llm-d/llm-d-inference-sim](https://github.com/llm-d/llm-d-inference-sim) | ✅ [#1102](https://github.com/llm-d/llm-d-inference-sim/pull/1102) | Return vLLM's success message on adapter load and unload |
 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 🟡 [#26477](https://github.com/paperclipai/paperclip/pull/26477) | Keep the side panel tab scroll when leaving it through the launcher |
 | [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | 🟡 [#884](https://github.com/KnowifyLab/Understand-Anything/pull/884) | Skip lines inside multi-line TOML values when finding section headers |
+| [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) | 🟡 [#2822](https://github.com/unclecode/crawl4ai/pull/2822) | Keep words of separate blocks apart inside links and table cells |
 | [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix) | 🟡 [#19048](https://github.com/Arize-ai/phoenix/pull/19048) | Fill F_STRING prompt variables in one pass in the TypeScript client |
+| [eternnoir/pyTelegramBotAPI](https://github.com/eternnoir/pyTelegramBotAPI) | 🟡 [#2674](https://github.com/eternnoir/pyTelegramBotAPI/pull/2674) | Decode nested objects that were left as dicts |
 | [sinclairzx81/typebox](https://github.com/sinclairzx81/typebox) | 🟡 [#1761](https://github.com/sinclairzx81/typebox/pull/1761) | Fix (Guard): Accept integer multiples of a fractional multipleOf |
 | [clean-css/clean-css](https://github.com/clean-css/clean-css) | 🟡 [#1334](https://github.com/clean-css/clean-css/pull/1334) | Preserve linear() easing in transition and animation |
 | [clean-css/clean-css](https://github.com/clean-css/clean-css) | 🟡 [#1330](https://github.com/clean-css/clean-css/pull/1330) | Keep layer and supports conditions when inlining @import |
@@ -81,9 +83,12 @@
 | [docling-project/docling-serve](https://github.com/docling-project/docling-serve) | 🟡 [#848](https://github.com/docling-project/docling-serve/pull/848) | Quote file names with commas or semicolons in the copied curl command |
 | [go-telegram/bot](https://github.com/go-telegram/bot) | 🟡 [#341](https://github.com/go-telegram/bot/pull/341) | Set and read game scores of inline messages |
 | [go-telegram/bot](https://github.com/go-telegram/bot) | 🟡 [#340](https://github.com/go-telegram/bot/pull/340) | Decode the gift of a user star transaction |
+| [andygrunwald/go-jira](https://github.com/andygrunwald/go-jira) | 🟡 [#790](https://github.com/andygrunwald/go-jira/pull/790) | Send deleteSubtasks as query parameter in Issue.Delete |
 | [Arize-ai/openinference](https://github.com/Arize-ai/openinference) | 🟡 [#4868](https://github.com/Arize-ai/openinference/pull/4868) | Record name and input of custom tool calls in chat completions |
 | [taoqf/node-html-parser](https://github.com/taoqf/node-html-parser) | 🟡 [#392](https://github.com/taoqf/node-html-parser/pull/392) | Clone all children of the root element |
 | [taoqf/node-html-parser](https://github.com/taoqf/node-html-parser) | 🟡 [#389](https://github.com/taoqf/node-html-parser/pull/389) | Keep words apart in structuredText when a line break is next to an inline element |
+| [ai-dynamo/aiperf](https://github.com/ai-dynamo/aiperf) | 🟡 [#1929](https://github.com/ai-dynamo/aiperf/pull/1929) | Keep prefix squeeze from lengthening traces |
+| [disgoorg/disgo](https://github.com/disgoorg/disgo) | 🟡 [#705](https://github.com/disgoorg/disgo/pull/705) | Allow sending fail_if_not_exists as false |
 | [awslabs/stickler](https://github.com/awslabs/stickler) | 🟡 [#765](https://github.com/awslabs/stickler/pull/765) | Score a NumPy scalar as its Python value |
 | [syntax-tree/mdast-util-directive](https://github.com/syntax-tree/mdast-util-directive) | 🟡 [#25](https://github.com/syntax-tree/mdast-util-directive/pull/25) | Fix escaping of labels of leaf and container directives |
 | [syntax-tree/mdast-util-directive](https://github.com/syntax-tree/mdast-util-directive) | 🟡 [#24](https://github.com/syntax-tree/mdast-util-directive/pull/24) | Fix escaping of colons after escaped characters |
