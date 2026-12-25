@@ -16,7 +16,7 @@
 <p align="center"><img src="assets/contributions.svg" alt="Open-source contributions: merged and in-review pull requests by project" width="520"></p>
 
 <!-- prs:start -->
-✅ **[28 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[27 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 24 projects. Every merged PR comes with a regression test. This section refreshes itself every hour.
+✅ **[29 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[26 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 24 projects. Every merged PR comes with a regression test. This section refreshes itself every hour.
 
 <details>
 <summary><b>Every pull request</b></summary>
@@ -32,6 +32,7 @@
 | [postcss/postcss](https://github.com/postcss/postcss) | ✅ [#2242](https://github.com/postcss/postcss/pull/2242) | Apply previous source maps when map.absolute is set |
 | [postcss/postcss](https://github.com/postcss/postcss) | 🟡 [#2244](https://github.com/postcss/postcss/pull/2244) | Rebase previous source map sources in NoWorkResult |
 | [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | ✅ [#7570](https://github.com/pipecat-ai/pipecat/pull/7570) | Drop binary messages that aren't UTF-8 in the RTVI client instead of disconnecting |
+| [Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured) | ✅ [#4999](https://github.com/Unstructured-IO/unstructured/pull/4999) | Keep the equations in Word documents |
 | [google/go-github](https://github.com/google/go-github) | ✅ [#4841](https://github.com/google/go-github/pull/4841) | Decode the head commit of check suites and merge groups |
 | [google/go-github](https://github.com/google/go-github) | ✅ [#4839](https://github.com/google/go-github/pull/4839) | Decode label, milestone and repository edits |
 | [google/go-github](https://github.com/google/go-github) | ✅ [#4822](https://github.com/google/go-github/pull/4822) | Return a slice from GetOrganizationCustomPropertySchema |
@@ -65,7 +66,6 @@
 | [llm-d/llm-d-inference-sim](https://github.com/llm-d/llm-d-inference-sim) | ✅ [#1102](https://github.com/llm-d/llm-d-inference-sim/pull/1102) | Return vLLM's success message on adapter load and unload |
 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 🟡 [#26477](https://github.com/paperclipai/paperclip/pull/26477) | Keep the side panel tab scroll when leaving it through the launcher |
 | [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | 🟡 [#884](https://github.com/KnowifyLab/Understand-Anything/pull/884) | Skip lines inside multi-line TOML values when finding section headers |
-| [Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured) | 🟡 [#4999](https://github.com/Unstructured-IO/unstructured/pull/4999) | Keep the equations in Word documents |
 | [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix) | 🟡 [#19048](https://github.com/Arize-ai/phoenix/pull/19048) | Fill F_STRING prompt variables in one pass in the TypeScript client |
 | [clean-css/clean-css](https://github.com/clean-css/clean-css) | 🟡 [#1330](https://github.com/clean-css/clean-css/pull/1330) | Keep layer and supports conditions when inlining @import |
 | [docling-project/docling-serve](https://github.com/docling-project/docling-serve) | 🟡 [#850](https://github.com/docling-project/docling-serve/pull/850) | Keep Remove file from opening the file picker on Enter or Space |
