@@ -16,7 +16,7 @@
 <p align="center"><img src="assets/contributions.svg" alt="Open-source contributions: merged and in-review pull requests by project" width="520"></p>
 
 <!-- prs:start -->
-✅ **[30 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[41 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 32 projects. Every merged PR comes with a regression test. This section refreshes itself every hour.
+✅ **[31 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[40 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 32 projects. Every merged PR comes with a regression test. This section refreshes itself every hour.
 
 <details>
 <summary><b>Every pull request</b></summary>
@@ -27,9 +27,9 @@
 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | ✅ [#9673](https://github.com/career-ops-hq/career-ops/pull/9673) | Drop Lever's lever-source[] tracking param from the job key |
 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | ✅ [#9418](https://github.com/career-ops-hq/career-ops/pull/9418) | Drop a group's closing bracket from the last skill token |
 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 🟡 [#10006](https://github.com/career-ops-hq/career-ops/pull/10006) | Read "pm" and "pw" after a pay figure as monthly and weekly |
+| [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | ✅ [#1000](https://github.com/ai-job-search-dev/ai-job-search/pull/1000) | Hide text with a zero-alpha colour (part of #785) |
 | [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | ✅ [#975](https://github.com/ai-job-search-dev/ai-job-search/pull/975) | Hide content-visibility:hidden, filter:opacity(0) and overflow:clip boxes (part of #785) |
 | [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | ✅ [#971](https://github.com/ai-job-search-dev/ai-job-search/pull/971) | Hide text in its background's colour (part of #785) |
-| [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | 🟡 [#1000](https://github.com/ai-job-search-dev/ai-job-search/pull/1000) | Hide text with a zero-alpha colour (part of #785) |
 | [postcss/postcss](https://github.com/postcss/postcss) | ✅ [#2242](https://github.com/postcss/postcss/pull/2242) | Apply previous source maps when map.absolute is set |
 | [postcss/postcss](https://github.com/postcss/postcss) | 🟡 [#2244](https://github.com/postcss/postcss/pull/2244) | Rebase previous source map sources in NoWorkResult |
 | [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | ✅ [#7570](https://github.com/pipecat-ai/pipecat/pull/7570) | Drop binary messages that aren't UTF-8 in the RTVI client instead of disconnecting |
