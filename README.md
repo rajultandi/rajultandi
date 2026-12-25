@@ -16,7 +16,7 @@
 <p align="center"><img src="assets/contributions.svg" alt="Open-source contributions: merged and in-review pull requests by project" width="520"></p>
 
 <!-- prs:start -->
-✅ **[29 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[42 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 32 projects. Every merged PR comes with a regression test. This section refreshes itself every hour.
+✅ **[30 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[41 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 32 projects. Every merged PR comes with a regression test. This section refreshes itself every hour.
 
 <details>
 <summary><b>Every pull request</b></summary>
@@ -35,6 +35,7 @@
 | [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | ✅ [#7570](https://github.com/pipecat-ai/pipecat/pull/7570) | Drop binary messages that aren't UTF-8 in the RTVI client instead of disconnecting |
 | [Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured) | ✅ [#4999](https://github.com/Unstructured-IO/unstructured/pull/4999) | Keep the equations in Word documents |
 | [Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured) | 🟡 [#5017](https://github.com/Unstructured-IO/unstructured/pull/5017) | Keep symbols inserted from the Symbol and Wingdings fonts |
+| [google/go-github](https://github.com/google/go-github) | ✅ [#4864](https://github.com/google/go-github/pull/4864) | Decode issue transfers in issues events |
 | [google/go-github](https://github.com/google/go-github) | ✅ [#4841](https://github.com/google/go-github/pull/4841) | Decode the head commit of check suites and merge groups |
 | [google/go-github](https://github.com/google/go-github) | ✅ [#4839](https://github.com/google/go-github/pull/4839) | Decode label, milestone and repository edits |
 | [google/go-github](https://github.com/google/go-github) | ✅ [#4822](https://github.com/google/go-github/pull/4822) | Return a slice from GetOrganizationCustomPropertySchema |
@@ -42,7 +43,6 @@
 | [google/go-github](https://github.com/google/go-github) | ✅ [#4819](https://github.com/google/go-github/pull/4819) | Decode PackageVersion rubygems_metadata from package webhooks |
 | [google/go-github](https://github.com/google/go-github) | ✅ [#4818](https://github.com/google/go-github/pull/4818) | Correct CustomPatternBackfillScan pattern_name JSON tag |
 | [google/go-github](https://github.com/google/go-github) | ✅ [#4812](https://github.com/google/go-github/pull/4812) | Correct EnterpriseTeam members_url JSON tag |
-| [google/go-github](https://github.com/google/go-github) | 🟡 [#4864](https://github.com/google/go-github/pull/4864) | Decode issue transfers in issues events |
 | [beautifier/js-beautify](https://github.com/beautifier/js-beautify) | ✅ [#2649](https://github.com/beautifier/js-beautify/pull/2649) | Format CSS declarations that come after a nested block |
 | [beautifier/js-beautify](https://github.com/beautifier/js-beautify) | ✅ [#2603](https://github.com/beautifier/js-beautify/pull/2603) | Don't add an empty line before a selector list or comment that opens a CSS block |
 | [beautifier/js-beautify](https://github.com/beautifier/js-beautify) | 🟡 [#2658](https://github.com/beautifier/js-beautify/pull/2658) | Don't put spaces around the + of LESS merge features |
