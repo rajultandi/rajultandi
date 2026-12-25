@@ -16,7 +16,7 @@
 <p align="center"><img src="assets/contributions.svg" alt="Open-source contributions: merged and in-review pull requests by project" width="520"></p>
 
 <!-- prs:start -->
-✅ **[29 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[26 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 24 projects. Every merged PR comes with a regression test. This section refreshes itself every hour.
+✅ **[29 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[37 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 27 projects. Every merged PR comes with a regression test. This section refreshes itself every hour.
 
 <details>
 <summary><b>Every pull request</b></summary>
@@ -29,10 +29,12 @@
 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 🟡 [#10006](https://github.com/career-ops-hq/career-ops/pull/10006) | Read "pm" and "pw" after a pay figure as monthly and weekly |
 | [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | ✅ [#975](https://github.com/ai-job-search-dev/ai-job-search/pull/975) | Hide content-visibility:hidden, filter:opacity(0) and overflow:clip boxes (part of #785) |
 | [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | ✅ [#971](https://github.com/ai-job-search-dev/ai-job-search/pull/971) | Hide text in its background's colour (part of #785) |
+| [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | 🟡 [#1000](https://github.com/ai-job-search-dev/ai-job-search/pull/1000) | Hide text with a zero-alpha colour (part of #785) |
 | [postcss/postcss](https://github.com/postcss/postcss) | ✅ [#2242](https://github.com/postcss/postcss/pull/2242) | Apply previous source maps when map.absolute is set |
 | [postcss/postcss](https://github.com/postcss/postcss) | 🟡 [#2244](https://github.com/postcss/postcss/pull/2244) | Rebase previous source map sources in NoWorkResult |
 | [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | ✅ [#7570](https://github.com/pipecat-ai/pipecat/pull/7570) | Drop binary messages that aren't UTF-8 in the RTVI client instead of disconnecting |
 | [Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured) | ✅ [#4999](https://github.com/Unstructured-IO/unstructured/pull/4999) | Keep the equations in Word documents |
+| [Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured) | 🟡 [#5017](https://github.com/Unstructured-IO/unstructured/pull/5017) | Keep symbols inserted from the Symbol and Wingdings fonts |
 | [google/go-github](https://github.com/google/go-github) | ✅ [#4841](https://github.com/google/go-github/pull/4841) | Decode the head commit of check suites and merge groups |
 | [google/go-github](https://github.com/google/go-github) | ✅ [#4839](https://github.com/google/go-github/pull/4839) | Decode label, milestone and repository edits |
 | [google/go-github](https://github.com/google/go-github) | ✅ [#4822](https://github.com/google/go-github/pull/4822) | Return a slice from GetOrganizationCustomPropertySchema |
@@ -40,8 +42,10 @@
 | [google/go-github](https://github.com/google/go-github) | ✅ [#4819](https://github.com/google/go-github/pull/4819) | Decode PackageVersion rubygems_metadata from package webhooks |
 | [google/go-github](https://github.com/google/go-github) | ✅ [#4818](https://github.com/google/go-github/pull/4818) | Correct CustomPatternBackfillScan pattern_name JSON tag |
 | [google/go-github](https://github.com/google/go-github) | ✅ [#4812](https://github.com/google/go-github/pull/4812) | Correct EnterpriseTeam members_url JSON tag |
+| [google/go-github](https://github.com/google/go-github) | 🟡 [#4864](https://github.com/google/go-github/pull/4864) | Decode issue transfers in issues events |
 | [beautifier/js-beautify](https://github.com/beautifier/js-beautify) | ✅ [#2649](https://github.com/beautifier/js-beautify/pull/2649) | Format CSS declarations that come after a nested block |
 | [beautifier/js-beautify](https://github.com/beautifier/js-beautify) | ✅ [#2603](https://github.com/beautifier/js-beautify/pull/2603) | Don't add an empty line before a selector list or comment that opens a CSS block |
+| [beautifier/js-beautify](https://github.com/beautifier/js-beautify) | 🟡 [#2658](https://github.com/beautifier/js-beautify/pull/2658) | Don't put spaces around the + of LESS merge features |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | ✅ [#7557](https://github.com/repowise-dev/repowise/pull/7557) | Run multi-token hook-bash commands through Git Bash on Windows |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | 🟡 [#7818](https://github.com/repowise-dev/repowise/pull/7818) | Keep a TS arrow function's return type in its signature |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | 🟡 [#7816](https://github.com/repowise-dev/repowise/pull/7816) | Keep a PHP method's declared return type in its signature |
@@ -62,16 +66,23 @@
 | [eslint-stylistic/eslint-stylistic](https://github.com/eslint-stylistic/eslint-stylistic) | 🟡 [#1406](https://github.com/eslint-stylistic/eslint-stylistic/pull/1406) | Don't remove comments or type arguments |
 | [honojs/middleware](https://github.com/honojs/middleware) | ✅ [#2401](https://github.com/honojs/middleware/pull/2401) | Keep quotes inside page descriptions in the RSS feed |
 | [honojs/middleware](https://github.com/honojs/middleware) | ✅ [#2379](https://github.com/honojs/middleware/pull/2379) | Read GET parameters that contain a literal question mark |
+| [honojs/middleware](https://github.com/honojs/middleware) | 🟡 [#2417](https://github.com/honojs/middleware/pull/2417) | Validate a required body only with the schema of its content type |
 | [llm-d/llm-d-inference-sim](https://github.com/llm-d/llm-d-inference-sim) | ✅ [#1112](https://github.com/llm-d/llm-d-inference-sim/pull/1112) | Report max_model_len as null for LoRA adapters |
 | [llm-d/llm-d-inference-sim](https://github.com/llm-d/llm-d-inference-sim) | ✅ [#1102](https://github.com/llm-d/llm-d-inference-sim/pull/1102) | Return vLLM's success message on adapter load and unload |
 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 🟡 [#26477](https://github.com/paperclipai/paperclip/pull/26477) | Keep the side panel tab scroll when leaving it through the launcher |
 | [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | 🟡 [#884](https://github.com/KnowifyLab/Understand-Anything/pull/884) | Skip lines inside multi-line TOML values when finding section headers |
 | [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix) | 🟡 [#19048](https://github.com/Arize-ai/phoenix/pull/19048) | Fill F_STRING prompt variables in one pass in the TypeScript client |
+| [sinclairzx81/typebox](https://github.com/sinclairzx81/typebox) | 🟡 [#1761](https://github.com/sinclairzx81/typebox/pull/1761) | Fix (Guard): Accept integer multiples of a fractional multipleOf |
+| [clean-css/clean-css](https://github.com/clean-css/clean-css) | 🟡 [#1334](https://github.com/clean-css/clean-css/pull/1334) | Preserve linear() easing in transition and animation |
 | [clean-css/clean-css](https://github.com/clean-css/clean-css) | 🟡 [#1330](https://github.com/clean-css/clean-css/pull/1330) | Keep layer and supports conditions when inlining @import |
+| [camelot-dev/camelot](https://github.com/camelot-dev/camelot) | 🟡 [#942](https://github.com/camelot-dev/camelot/pull/942) | [MRG] Fix lattice tables on a page with a CropBox |
 | [docling-project/docling-serve](https://github.com/docling-project/docling-serve) | 🟡 [#850](https://github.com/docling-project/docling-serve/pull/850) | Keep Remove file from opening the file picker on Enter or Space |
 | [docling-project/docling-serve](https://github.com/docling-project/docling-serve) | 🟡 [#849](https://github.com/docling-project/docling-serve/pull/849) | Send option values literally in the copied curl command |
 | [docling-project/docling-serve](https://github.com/docling-project/docling-serve) | 🟡 [#848](https://github.com/docling-project/docling-serve/pull/848) | Quote file names with commas or semicolons in the copied curl command |
+| [go-telegram/bot](https://github.com/go-telegram/bot) | 🟡 [#341](https://github.com/go-telegram/bot/pull/341) | Set and read game scores of inline messages |
+| [go-telegram/bot](https://github.com/go-telegram/bot) | 🟡 [#340](https://github.com/go-telegram/bot/pull/340) | Decode the gift of a user star transaction |
 | [Arize-ai/openinference](https://github.com/Arize-ai/openinference) | 🟡 [#4868](https://github.com/Arize-ai/openinference/pull/4868) | Record name and input of custom tool calls in chat completions |
+| [taoqf/node-html-parser](https://github.com/taoqf/node-html-parser) | 🟡 [#392](https://github.com/taoqf/node-html-parser/pull/392) | Clone all children of the root element |
 | [taoqf/node-html-parser](https://github.com/taoqf/node-html-parser) | 🟡 [#389](https://github.com/taoqf/node-html-parser/pull/389) | Keep words apart in structuredText when a line break is next to an inline element |
 | [awslabs/stickler](https://github.com/awslabs/stickler) | 🟡 [#765](https://github.com/awslabs/stickler/pull/765) | Score a NumPy scalar as its Python value |
 | [syntax-tree/mdast-util-directive](https://github.com/syntax-tree/mdast-util-directive) | 🟡 [#25](https://github.com/syntax-tree/mdast-util-directive/pull/25) | Fix escaping of labels of leaf and container directives |
