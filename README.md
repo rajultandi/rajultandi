@@ -16,7 +16,7 @@
 <p align="center"><img src="assets/contributions.svg" alt="Open-source contributions: merged and in-review pull requests by project" width="520"></p>
 
 <!-- prs:start -->
-✅ **[32 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[51 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 37 projects. Every merged PR comes with a regression test. This section refreshes itself every hour.
+✅ **[33 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[50 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 37 projects. Every merged PR comes with a regression test. This section refreshes itself every hour.
 
 <details>
 <summary><b>Every pull request</b></summary>
@@ -48,6 +48,8 @@
 | [beautifier/js-beautify](https://github.com/beautifier/js-beautify) | ✅ [#2603](https://github.com/beautifier/js-beautify/pull/2603) | Don't add an empty line before a selector list or comment that opens a CSS block |
 | [beautifier/js-beautify](https://github.com/beautifier/js-beautify) | 🟡 [#2664](https://github.com/beautifier/js-beautify/pull/2664) | Keep import attributes on the line of the import |
 | [beautifier/js-beautify](https://github.com/beautifier/js-beautify) | 🟡 [#2658](https://github.com/beautifier/js-beautify/pull/2658) | Don't put spaces around the + of LESS merge features |
+| [eternnoir/pyTelegramBotAPI](https://github.com/eternnoir/pyTelegramBotAPI) | ✅ [#2674](https://github.com/eternnoir/pyTelegramBotAPI/pull/2674) | Decode nested objects that were left as dicts |
+| [eternnoir/pyTelegramBotAPI](https://github.com/eternnoir/pyTelegramBotAPI) | 🟡 [#2676](https://github.com/eternnoir/pyTelegramBotAPI/pull/2676) | Apply the default options of the bot when sending paid media, live photos and rich messages |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | ✅ [#7557](https://github.com/repowise-dev/repowise/pull/7557) | Run multi-token hook-bash commands through Git Bash on Windows |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | 🟡 [#7818](https://github.com/repowise-dev/repowise/pull/7818) | Keep a TS arrow function's return type in its signature |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | 🟡 [#7816](https://github.com/repowise-dev/repowise/pull/7816) | Keep a PHP method's declared return type in its signature |
@@ -79,8 +81,6 @@
 | [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) | 🟡 [#2822](https://github.com/unclecode/crawl4ai/pull/2822) | Keep words of separate blocks apart inside links and table cells |
 | [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix) | 🟡 [#19048](https://github.com/Arize-ai/phoenix/pull/19048) | Fill F_STRING prompt variables in one pass in the TypeScript client |
 | [open-circle/valibot](https://github.com/open-circle/valibot) | 🟡 [#1896](https://github.com/open-circle/valibot/pull/1896) | Add support for nonOptional schema |
-| [eternnoir/pyTelegramBotAPI](https://github.com/eternnoir/pyTelegramBotAPI) | 🟡 [#2676](https://github.com/eternnoir/pyTelegramBotAPI/pull/2676) | Apply the default options of the bot when sending paid media, live photos and rich messages |
-| [eternnoir/pyTelegramBotAPI](https://github.com/eternnoir/pyTelegramBotAPI) | 🟡 [#2674](https://github.com/eternnoir/pyTelegramBotAPI/pull/2674) | Decode nested objects that were left as dicts |
 | [sinclairzx81/typebox](https://github.com/sinclairzx81/typebox) | 🟡 [#1761](https://github.com/sinclairzx81/typebox/pull/1761) | Fix (Guard): Accept integer multiples of a fractional multipleOf |
 | [beancount/beancount](https://github.com/beancount/beancount) | 🟡 [#1097](https://github.com/beancount/beancount/pull/1097) | Bean-format: ignore quotes in comments when tracking multiline strings |
 | [clean-css/clean-css](https://github.com/clean-css/clean-css) | 🟡 [#1335](https://github.com/clean-css/clean-css/pull/1335) | Fix crash on @namespace when unused at-rules are removed |
