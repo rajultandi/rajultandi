@@ -16,7 +16,7 @@
 <p align="center"><img src="assets/contributions.svg" alt="Open-source contributions: merged and in-review pull requests by project" width="520"></p>
 
 <!-- prs:start -->
-✅ **[31 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[40 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 32 projects. Every merged PR comes with a regression test. This section refreshes itself every hour.
+✅ **[32 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[39 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 32 projects. Every merged PR comes with a regression test. This section refreshes itself every hour.
 
 <details>
 <summary><b>Every pull request</b></summary>
@@ -62,6 +62,7 @@
 | [slack-go/slack](https://github.com/slack-go/slack) | ✅ [#1798](https://github.com/slack-go/slack/pull/1798) | Decode recording notetaking |
 | [slack-go/slack](https://github.com/slack-go/slack) | 🟡 [#1805](https://github.com/slack-go/slack/pull/1805) | Decode the can_huddle conversation pref |
 | [slack-go/slack](https://github.com/slack-go/slack) | 🟡 [#1804](https://github.com/slack-go/slack/pull/1804) | Decode the item in star events |
+| [camelot-dev/camelot](https://github.com/camelot-dev/camelot) | ✅ [#942](https://github.com/camelot-dev/camelot/pull/942) | [MRG] Fix lattice tables on a page with a CropBox |
 | [eslint-stylistic/eslint-stylistic](https://github.com/eslint-stylistic/eslint-stylistic) | ✅ [#1387](https://github.com/eslint-stylistic/eslint-stylistic/pull/1387) | Don't insert a delimiter after the opening brace of TS members |
 | [eslint-stylistic/eslint-stylistic](https://github.com/eslint-stylistic/eslint-stylistic) | 🟡 [#1406](https://github.com/eslint-stylistic/eslint-stylistic/pull/1406) | Don't remove comments or type arguments |
 | [honojs/middleware](https://github.com/honojs/middleware) | ✅ [#2401](https://github.com/honojs/middleware/pull/2401) | Keep quotes inside page descriptions in the RSS feed |
@@ -77,7 +78,6 @@
 | [sinclairzx81/typebox](https://github.com/sinclairzx81/typebox) | 🟡 [#1761](https://github.com/sinclairzx81/typebox/pull/1761) | Fix (Guard): Accept integer multiples of a fractional multipleOf |
 | [clean-css/clean-css](https://github.com/clean-css/clean-css) | 🟡 [#1334](https://github.com/clean-css/clean-css/pull/1334) | Preserve linear() easing in transition and animation |
 | [clean-css/clean-css](https://github.com/clean-css/clean-css) | 🟡 [#1330](https://github.com/clean-css/clean-css/pull/1330) | Keep layer and supports conditions when inlining @import |
-| [camelot-dev/camelot](https://github.com/camelot-dev/camelot) | 🟡 [#942](https://github.com/camelot-dev/camelot/pull/942) | [MRG] Fix lattice tables on a page with a CropBox |
 | [docling-project/docling-serve](https://github.com/docling-project/docling-serve) | 🟡 [#850](https://github.com/docling-project/docling-serve/pull/850) | Keep Remove file from opening the file picker on Enter or Space |
 | [docling-project/docling-serve](https://github.com/docling-project/docling-serve) | 🟡 [#849](https://github.com/docling-project/docling-serve/pull/849) | Send option values literally in the copied curl command |
 | [docling-project/docling-serve](https://github.com/docling-project/docling-serve) | 🟡 [#848](https://github.com/docling-project/docling-serve/pull/848) | Quote file names with commas or semicolons in the copied curl command |
