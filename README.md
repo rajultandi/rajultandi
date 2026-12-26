@@ -16,7 +16,7 @@
 <p align="center"><img src="assets/contributions.svg" alt="Open-source contributions: merged and in-review pull requests by project" width="520"></p>
 
 <!-- prs:start -->
-✅ **[32 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[39 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 32 projects. Every merged PR comes with a regression test. This section refreshes itself every hour.
+✅ **[32 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[51 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 37 projects. Every merged PR comes with a regression test. This section refreshes itself every hour.
 
 <details>
 <summary><b>Every pull request</b></summary>
@@ -34,6 +34,7 @@
 | [postcss/postcss](https://github.com/postcss/postcss) | 🟡 [#2244](https://github.com/postcss/postcss/pull/2244) | Rebase previous source map sources in NoWorkResult |
 | [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | ✅ [#7570](https://github.com/pipecat-ai/pipecat/pull/7570) | Drop binary messages that aren't UTF-8 in the RTVI client instead of disconnecting |
 | [Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured) | ✅ [#4999](https://github.com/Unstructured-IO/unstructured/pull/4999) | Keep the equations in Word documents |
+| [Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured) | 🟡 [#5033](https://github.com/Unstructured-IO/unstructured/pull/5033) | Keep code blocks in list items as code |
 | [Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured) | 🟡 [#5017](https://github.com/Unstructured-IO/unstructured/pull/5017) | Keep symbols inserted from the Symbol and Wingdings fonts |
 | [google/go-github](https://github.com/google/go-github) | ✅ [#4864](https://github.com/google/go-github/pull/4864) | Decode issue transfers in issues events |
 | [google/go-github](https://github.com/google/go-github) | ✅ [#4841](https://github.com/google/go-github/pull/4841) | Decode the head commit of check suites and merge groups |
@@ -45,6 +46,7 @@
 | [google/go-github](https://github.com/google/go-github) | ✅ [#4812](https://github.com/google/go-github/pull/4812) | Correct EnterpriseTeam members_url JSON tag |
 | [beautifier/js-beautify](https://github.com/beautifier/js-beautify) | ✅ [#2649](https://github.com/beautifier/js-beautify/pull/2649) | Format CSS declarations that come after a nested block |
 | [beautifier/js-beautify](https://github.com/beautifier/js-beautify) | ✅ [#2603](https://github.com/beautifier/js-beautify/pull/2603) | Don't add an empty line before a selector list or comment that opens a CSS block |
+| [beautifier/js-beautify](https://github.com/beautifier/js-beautify) | 🟡 [#2664](https://github.com/beautifier/js-beautify/pull/2664) | Keep import attributes on the line of the import |
 | [beautifier/js-beautify](https://github.com/beautifier/js-beautify) | 🟡 [#2658](https://github.com/beautifier/js-beautify/pull/2658) | Don't put spaces around the + of LESS merge features |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | ✅ [#7557](https://github.com/repowise-dev/repowise/pull/7557) | Run multi-token hook-bash commands through Git Bash on Windows |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | 🟡 [#7818](https://github.com/repowise-dev/repowise/pull/7818) | Keep a TS arrow function's return type in its signature |
@@ -63,6 +65,7 @@
 | [slack-go/slack](https://github.com/slack-go/slack) | 🟡 [#1805](https://github.com/slack-go/slack/pull/1805) | Decode the can_huddle conversation pref |
 | [slack-go/slack](https://github.com/slack-go/slack) | 🟡 [#1804](https://github.com/slack-go/slack/pull/1804) | Decode the item in star events |
 | [camelot-dev/camelot](https://github.com/camelot-dev/camelot) | ✅ [#942](https://github.com/camelot-dev/camelot/pull/942) | [MRG] Fix lattice tables on a page with a CropBox |
+| [camelot-dev/camelot](https://github.com/camelot-dev/camelot) | 🟡 [#944](https://github.com/camelot-dev/camelot/pull/944) | [MRG] Read tables on upside-down pages in the right order |
 | [eslint-stylistic/eslint-stylistic](https://github.com/eslint-stylistic/eslint-stylistic) | ✅ [#1387](https://github.com/eslint-stylistic/eslint-stylistic/pull/1387) | Don't insert a delimiter after the opening brace of TS members |
 | [eslint-stylistic/eslint-stylistic](https://github.com/eslint-stylistic/eslint-stylistic) | 🟡 [#1406](https://github.com/eslint-stylistic/eslint-stylistic/pull/1406) | Don't remove comments or type arguments |
 | [honojs/middleware](https://github.com/honojs/middleware) | ✅ [#2401](https://github.com/honojs/middleware/pull/2401) | Keep quotes inside page descriptions in the RSS feed |
@@ -72,21 +75,30 @@
 | [llm-d/llm-d-inference-sim](https://github.com/llm-d/llm-d-inference-sim) | ✅ [#1102](https://github.com/llm-d/llm-d-inference-sim/pull/1102) | Return vLLM's success message on adapter load and unload |
 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 🟡 [#26477](https://github.com/paperclipai/paperclip/pull/26477) | Keep the side panel tab scroll when leaving it through the launcher |
 | [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | 🟡 [#884](https://github.com/KnowifyLab/Understand-Anything/pull/884) | Skip lines inside multi-line TOML values when finding section headers |
+| [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) | 🟡 [#2827](https://github.com/unclecode/crawl4ai/pull/2827) | Keep words of separate blocks apart in link text |
 | [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) | 🟡 [#2822](https://github.com/unclecode/crawl4ai/pull/2822) | Keep words of separate blocks apart inside links and table cells |
 | [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix) | 🟡 [#19048](https://github.com/Arize-ai/phoenix/pull/19048) | Fill F_STRING prompt variables in one pass in the TypeScript client |
+| [open-circle/valibot](https://github.com/open-circle/valibot) | 🟡 [#1896](https://github.com/open-circle/valibot/pull/1896) | Add support for nonOptional schema |
+| [eternnoir/pyTelegramBotAPI](https://github.com/eternnoir/pyTelegramBotAPI) | 🟡 [#2676](https://github.com/eternnoir/pyTelegramBotAPI/pull/2676) | Apply the default options of the bot when sending paid media, live photos and rich messages |
 | [eternnoir/pyTelegramBotAPI](https://github.com/eternnoir/pyTelegramBotAPI) | 🟡 [#2674](https://github.com/eternnoir/pyTelegramBotAPI/pull/2674) | Decode nested objects that were left as dicts |
 | [sinclairzx81/typebox](https://github.com/sinclairzx81/typebox) | 🟡 [#1761](https://github.com/sinclairzx81/typebox/pull/1761) | Fix (Guard): Accept integer multiples of a fractional multipleOf |
+| [beancount/beancount](https://github.com/beancount/beancount) | 🟡 [#1097](https://github.com/beancount/beancount/pull/1097) | Bean-format: ignore quotes in comments when tracking multiline strings |
+| [clean-css/clean-css](https://github.com/clean-css/clean-css) | 🟡 [#1335](https://github.com/clean-css/clean-css/pull/1335) | Fix crash on @namespace when unused at-rules are removed |
 | [clean-css/clean-css](https://github.com/clean-css/clean-css) | 🟡 [#1334](https://github.com/clean-css/clean-css/pull/1334) | Preserve linear() easing in transition and animation |
 | [clean-css/clean-css](https://github.com/clean-css/clean-css) | 🟡 [#1330](https://github.com/clean-css/clean-css/pull/1330) | Keep layer and supports conditions when inlining @import |
+| [jsonata-js/jsonata](https://github.com/jsonata-js/jsonata) | 🟡 [#936](https://github.com/jsonata-js/jsonata/pull/936) | Allow the parent operator in a path after an order-by |
 | [docling-project/docling-serve](https://github.com/docling-project/docling-serve) | 🟡 [#850](https://github.com/docling-project/docling-serve/pull/850) | Keep Remove file from opening the file picker on Enter or Space |
 | [docling-project/docling-serve](https://github.com/docling-project/docling-serve) | 🟡 [#849](https://github.com/docling-project/docling-serve/pull/849) | Send option values literally in the copied curl command |
 | [docling-project/docling-serve](https://github.com/docling-project/docling-serve) | 🟡 [#848](https://github.com/docling-project/docling-serve/pull/848) | Quote file names with commas or semicolons in the copied curl command |
 | [go-telegram/bot](https://github.com/go-telegram/bot) | 🟡 [#341](https://github.com/go-telegram/bot/pull/341) | Set and read game scores of inline messages |
 | [go-telegram/bot](https://github.com/go-telegram/bot) | 🟡 [#340](https://github.com/go-telegram/bot/pull/340) | Decode the gift of a user star transaction |
+| [atlassian-api/atlassian-python-api](https://github.com/atlassian-api/atlassian-python-api) | 🟡 [#1817](https://github.com/atlassian-api/atlassian-python-api/pull/1817) | [Bitbucket] merge_pull_request: apply merge_strategy on Server/Data Center |
+| [andygrunwald/go-jira](https://github.com/andygrunwald/go-jira) | 🟡 [#792](https://github.com/andygrunwald/go-jira/pull/792) | Send the documented customer fields in ServiceDesk.AddCustomers and RemoveCustomers |
 | [andygrunwald/go-jira](https://github.com/andygrunwald/go-jira) | 🟡 [#790](https://github.com/andygrunwald/go-jira/pull/790) | Send deleteSubtasks as query parameter in Issue.Delete |
 | [Arize-ai/openinference](https://github.com/Arize-ai/openinference) | 🟡 [#4868](https://github.com/Arize-ai/openinference/pull/4868) | Record name and input of custom tool calls in chat completions |
 | [taoqf/node-html-parser](https://github.com/taoqf/node-html-parser) | 🟡 [#392](https://github.com/taoqf/node-html-parser/pull/392) | Clone all children of the root element |
 | [taoqf/node-html-parser](https://github.com/taoqf/node-html-parser) | 🟡 [#389](https://github.com/taoqf/node-html-parser/pull/389) | Keep words apart in structuredText when a line break is next to an inline element |
+| [miyuchina/mistletoe](https://github.com/miyuchina/mistletoe) | 🟡 [#402](https://github.com/miyuchina/mistletoe/pull/402) | Keep no-break spaces when word wrapping |
 | [ai-dynamo/aiperf](https://github.com/ai-dynamo/aiperf) | 🟡 [#1929](https://github.com/ai-dynamo/aiperf/pull/1929) | Keep prefix squeeze from lengthening traces |
 | [disgoorg/disgo](https://github.com/disgoorg/disgo) | 🟡 [#705](https://github.com/disgoorg/disgo/pull/705) | Allow sending fail_if_not_exists as false |
 | [awslabs/stickler](https://github.com/awslabs/stickler) | 🟡 [#765](https://github.com/awslabs/stickler/pull/765) | Score a NumPy scalar as its Python value |
