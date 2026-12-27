@@ -16,7 +16,7 @@
 <p align="center"><img src="assets/contributions.svg" alt="Open-source contributions: merged and in-review pull requests by project" width="520"></p>
 
 <!-- prs:start -->
-✅ **[38 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[45 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 37 projects. Every merged PR comes with a regression test. This section refreshes itself every hour.
+✅ **[39 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[44 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 37 projects. Every merged PR comes with a regression test. This section refreshes itself every hour.
 
 <details>
 <summary><b>Every pull request</b></summary>
@@ -52,8 +52,8 @@
 | [eternnoir/pyTelegramBotAPI](https://github.com/eternnoir/pyTelegramBotAPI) | 🟡 [#2676](https://github.com/eternnoir/pyTelegramBotAPI/pull/2676) | Apply the default options of the bot when sending paid media, live photos and rich messages |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | ✅ [#7818](https://github.com/repowise-dev/repowise/pull/7818) | Keep a TS arrow function's return type in its signature |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | ✅ [#7816](https://github.com/repowise-dev/repowise/pull/7816) | Keep a PHP method's declared return type in its signature |
+| [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | ✅ [#7585](https://github.com/repowise-dev/repowise/pull/7585) | Don't offer Extract Helper for a run of annotated JPA fields |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | ✅ [#7557](https://github.com/repowise-dev/repowise/pull/7557) | Run multi-token hook-bash commands through Git Bash on Windows |
-| [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | 🟡 [#7585](https://github.com/repowise-dev/repowise/pull/7585) | Don't offer Extract Helper for a run of annotated JPA fields |
 | [microsoft/typespec](https://github.com/microsoft/typespec) | ✅ [#12885](https://github.com/microsoft/typespec/pull/12885) | Fix blank line and extra indent for a union used as a decorator argument |
 | [microsoft/typespec](https://github.com/microsoft/typespec) | 🟡 [#12884](https://github.com/microsoft/typespec/pull/12884) | Fix formatter crash for comments between a member name and its value |
 | [react/metro](https://github.com/react/metro) | ✅ [#2512](https://github.com/react/metro/pull/2512) | Don't revive an HMR client group whose last client disconnected during an update |
