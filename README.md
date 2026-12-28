@@ -16,7 +16,7 @@
 <p align="center"><img src="assets/contributions.svg" alt="Open-source contributions: merged and in-review pull requests by project" width="520"></p>
 
 <!-- prs:start -->
-✅ **[42 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[41 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 37 projects. Every merged PR comes with a regression test. This section refreshes itself every hour.
+✅ **[44 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[39 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 37 projects. Every merged PR comes with a regression test. This section refreshes itself every hour.
 
 <details>
 <summary><b>Every pull request</b></summary>
@@ -73,6 +73,8 @@
 | [go-telegram/bot](https://github.com/go-telegram/bot) | ✅ [#341](https://github.com/go-telegram/bot/pull/341) | Set and read game scores of inline messages |
 | [go-telegram/bot](https://github.com/go-telegram/bot) | ✅ [#340](https://github.com/go-telegram/bot/pull/340) | Decode the gift of a user star transaction |
 | [atlassian-api/atlassian-python-api](https://github.com/atlassian-api/atlassian-python-api) | ✅ [#1817](https://github.com/atlassian-api/atlassian-python-api/pull/1817) | [Bitbucket] merge_pull_request: apply merge_strategy on Server/Data Center |
+| [taoqf/node-html-parser](https://github.com/taoqf/node-html-parser) | ✅ [#392](https://github.com/taoqf/node-html-parser/pull/392) | Clone all children of the root element |
+| [taoqf/node-html-parser](https://github.com/taoqf/node-html-parser) | ✅ [#389](https://github.com/taoqf/node-html-parser/pull/389) | Keep words apart in structuredText when a line break is next to an inline element |
 | [honojs/middleware](https://github.com/honojs/middleware) | ✅ [#2401](https://github.com/honojs/middleware/pull/2401) | Keep quotes inside page descriptions in the RSS feed |
 | [honojs/middleware](https://github.com/honojs/middleware) | ✅ [#2379](https://github.com/honojs/middleware/pull/2379) | Read GET parameters that contain a literal question mark |
 | [honojs/middleware](https://github.com/honojs/middleware) | 🟡 [#2417](https://github.com/honojs/middleware/pull/2417) | Validate a required body only with the schema of its content type |
@@ -96,8 +98,6 @@
 | [andygrunwald/go-jira](https://github.com/andygrunwald/go-jira) | 🟡 [#792](https://github.com/andygrunwald/go-jira/pull/792) | Send the documented customer fields in ServiceDesk.AddCustomers and RemoveCustomers |
 | [andygrunwald/go-jira](https://github.com/andygrunwald/go-jira) | 🟡 [#790](https://github.com/andygrunwald/go-jira/pull/790) | Send deleteSubtasks as query parameter in Issue.Delete |
 | [Arize-ai/openinference](https://github.com/Arize-ai/openinference) | 🟡 [#4868](https://github.com/Arize-ai/openinference/pull/4868) | Record name and input of custom tool calls in chat completions |
-| [taoqf/node-html-parser](https://github.com/taoqf/node-html-parser) | 🟡 [#392](https://github.com/taoqf/node-html-parser/pull/392) | Clone all children of the root element |
-| [taoqf/node-html-parser](https://github.com/taoqf/node-html-parser) | 🟡 [#389](https://github.com/taoqf/node-html-parser/pull/389) | Keep words apart in structuredText when a line break is next to an inline element |
 | [miyuchina/mistletoe](https://github.com/miyuchina/mistletoe) | 🟡 [#402](https://github.com/miyuchina/mistletoe/pull/402) | Keep no-break spaces when word wrapping |
 | [ai-dynamo/aiperf](https://github.com/ai-dynamo/aiperf) | 🟡 [#1929](https://github.com/ai-dynamo/aiperf/pull/1929) | Keep prefix squeeze from lengthening traces |
 | [disgoorg/disgo](https://github.com/disgoorg/disgo) | 🟡 [#705](https://github.com/disgoorg/disgo/pull/705) | Allow sending fail_if_not_exists as false |
