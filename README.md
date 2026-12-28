@@ -16,7 +16,7 @@
 <p align="center"><img src="assets/contributions.svg" alt="Open-source contributions: merged and in-review pull requests by project" width="520"></p>
 
 <!-- prs:start -->
-✅ **[44 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[39 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 37 projects. Every merged PR comes with a regression test. This section refreshes itself every hour.
+✅ **[45 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[38 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 37 projects. Every merged PR comes with a regression test. This section refreshes itself every hour.
 
 <details>
 <summary><b>Every pull request</b></summary>
@@ -80,6 +80,7 @@
 | [honojs/middleware](https://github.com/honojs/middleware) | 🟡 [#2417](https://github.com/honojs/middleware/pull/2417) | Validate a required body only with the schema of its content type |
 | [llm-d/llm-d-inference-sim](https://github.com/llm-d/llm-d-inference-sim) | ✅ [#1112](https://github.com/llm-d/llm-d-inference-sim/pull/1112) | Report max_model_len as null for LoRA adapters |
 | [llm-d/llm-d-inference-sim](https://github.com/llm-d/llm-d-inference-sim) | ✅ [#1102](https://github.com/llm-d/llm-d-inference-sim/pull/1102) | Return vLLM's success message on adapter load and unload |
+| [awslabs/stickler](https://github.com/awslabs/stickler) | ✅ [#765](https://github.com/awslabs/stickler/pull/765) | Score a NumPy scalar as its Python value |
 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 🟡 [#26477](https://github.com/paperclipai/paperclip/pull/26477) | Keep the side panel tab scroll when leaving it through the launcher |
 | [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | 🟡 [#884](https://github.com/KnowifyLab/Understand-Anything/pull/884) | Skip lines inside multi-line TOML values when finding section headers |
 | [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) | 🟡 [#2827](https://github.com/unclecode/crawl4ai/pull/2827) | Keep words of separate blocks apart in link text |
@@ -101,7 +102,6 @@
 | [miyuchina/mistletoe](https://github.com/miyuchina/mistletoe) | 🟡 [#402](https://github.com/miyuchina/mistletoe/pull/402) | Keep no-break spaces when word wrapping |
 | [ai-dynamo/aiperf](https://github.com/ai-dynamo/aiperf) | 🟡 [#1929](https://github.com/ai-dynamo/aiperf/pull/1929) | Keep prefix squeeze from lengthening traces |
 | [disgoorg/disgo](https://github.com/disgoorg/disgo) | 🟡 [#705](https://github.com/disgoorg/disgo/pull/705) | Allow sending fail_if_not_exists as false |
-| [awslabs/stickler](https://github.com/awslabs/stickler) | 🟡 [#765](https://github.com/awslabs/stickler/pull/765) | Score a NumPy scalar as its Python value |
 | [syntax-tree/mdast-util-directive](https://github.com/syntax-tree/mdast-util-directive) | 🟡 [#25](https://github.com/syntax-tree/mdast-util-directive/pull/25) | Fix escaping of labels of leaf and container directives |
 | [syntax-tree/mdast-util-directive](https://github.com/syntax-tree/mdast-util-directive) | 🟡 [#24](https://github.com/syntax-tree/mdast-util-directive/pull/24) | Fix escaping of colons after escaped characters |
 | [aixolotl/microsoft-planner-mcp](https://github.com/aixolotl/microsoft-planner-mcp) | 🟡 [#99](https://github.com/aixolotl/microsoft-planner-mcp/pull/99) | A task filter with a doubled quote in a string drops the rest of the filter |
