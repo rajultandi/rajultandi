@@ -16,7 +16,7 @@
 <p align="center"><img src="assets/contributions.svg" alt="Open-source contributions: merged and in-review pull requests by project" width="520"></p>
 
 <!-- prs:start -->
-✅ **[46 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[37 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 37 projects. Every merged PR comes with a regression test. This section refreshes itself every hour.
+✅ **[49 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[38 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 37 projects. Every merged PR comes with a regression test. This section refreshes itself every hour.
 
 <details>
 <summary><b>Every pull request</b></summary>
@@ -50,6 +50,7 @@
 | [beautifier/js-beautify](https://github.com/beautifier/js-beautify) | 🟡 [#2658](https://github.com/beautifier/js-beautify/pull/2658) | Don't put spaces around the + of LESS merge features |
 | [eternnoir/pyTelegramBotAPI](https://github.com/eternnoir/pyTelegramBotAPI) | ✅ [#2676](https://github.com/eternnoir/pyTelegramBotAPI/pull/2676) | Apply the default options of the bot when sending paid media, live photos and rich messages |
 | [eternnoir/pyTelegramBotAPI](https://github.com/eternnoir/pyTelegramBotAPI) | ✅ [#2674](https://github.com/eternnoir/pyTelegramBotAPI/pull/2674) | Decode nested objects that were left as dicts |
+| [eternnoir/pyTelegramBotAPI](https://github.com/eternnoir/pyTelegramBotAPI) | 🟡 [#2690](https://github.com/eternnoir/pyTelegramBotAPI/pull/2690) | Await the request in async get_business_account_star_balance |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | ✅ [#7818](https://github.com/repowise-dev/repowise/pull/7818) | Keep a TS arrow function's return type in its signature |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | ✅ [#7816](https://github.com/repowise-dev/repowise/pull/7816) | Keep a PHP method's declared return type in its signature |
 | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | ✅ [#7585](https://github.com/repowise-dev/repowise/pull/7585) | Don't offer Extract Helper for a run of annotated JPA fields |
@@ -72,12 +73,16 @@
 | [eslint-stylistic/eslint-stylistic](https://github.com/eslint-stylistic/eslint-stylistic) | ✅ [#1387](https://github.com/eslint-stylistic/eslint-stylistic/pull/1387) | Don't insert a delimiter after the opening brace of TS members |
 | [go-telegram/bot](https://github.com/go-telegram/bot) | ✅ [#341](https://github.com/go-telegram/bot/pull/341) | Set and read game scores of inline messages |
 | [go-telegram/bot](https://github.com/go-telegram/bot) | ✅ [#340](https://github.com/go-telegram/bot/pull/340) | Decode the gift of a user star transaction |
+| [go-telegram/bot](https://github.com/go-telegram/bot) | 🟡 [#348](https://github.com/go-telegram/bot/pull/348) | Allow sending false for allows_revoting and can_restrict_members |
 | [atlassian-api/atlassian-python-api](https://github.com/atlassian-api/atlassian-python-api) | ✅ [#1817](https://github.com/atlassian-api/atlassian-python-api/pull/1817) | [Bitbucket] merge_pull_request: apply merge_strategy on Server/Data Center |
+| [atlassian-api/atlassian-python-api](https://github.com/atlassian-api/atlassian-python-api) | 🟡 [#1832](https://github.com/atlassian-api/atlassian-python-api/pull/1832) | [Jira] JiraCloud: call the Connect and Forge app endpoints at their own path |
+| [taoqf/node-html-parser](https://github.com/taoqf/node-html-parser) | ✅ [#403](https://github.com/taoqf/node-html-parser/pull/403) | Match tag names in selectors case-insensitively |
 | [taoqf/node-html-parser](https://github.com/taoqf/node-html-parser) | ✅ [#392](https://github.com/taoqf/node-html-parser/pull/392) | Clone all children of the root element |
 | [taoqf/node-html-parser](https://github.com/taoqf/node-html-parser) | ✅ [#389](https://github.com/taoqf/node-html-parser/pull/389) | Keep words apart in structuredText when a line break is next to an inline element |
+| [honojs/middleware](https://github.com/honojs/middleware) | ✅ [#2417](https://github.com/honojs/middleware/pull/2417) | Validate a required body only with the schema of its content type |
 | [honojs/middleware](https://github.com/honojs/middleware) | ✅ [#2401](https://github.com/honojs/middleware/pull/2401) | Keep quotes inside page descriptions in the RSS feed |
 | [honojs/middleware](https://github.com/honojs/middleware) | ✅ [#2379](https://github.com/honojs/middleware/pull/2379) | Read GET parameters that contain a literal question mark |
-| [honojs/middleware](https://github.com/honojs/middleware) | 🟡 [#2417](https://github.com/honojs/middleware/pull/2417) | Validate a required body only with the schema of its content type |
+| [disgoorg/disgo](https://github.com/disgoorg/disgo) | ✅ [#705](https://github.com/disgoorg/disgo/pull/705) | Allow sending fail_if_not_exists as false |
 | [llm-d/llm-d-inference-sim](https://github.com/llm-d/llm-d-inference-sim) | ✅ [#1112](https://github.com/llm-d/llm-d-inference-sim/pull/1112) | Report max_model_len as null for LoRA adapters |
 | [llm-d/llm-d-inference-sim](https://github.com/llm-d/llm-d-inference-sim) | ✅ [#1102](https://github.com/llm-d/llm-d-inference-sim/pull/1102) | Return vLLM's success message on adapter load and unload |
 | [awslabs/stickler](https://github.com/awslabs/stickler) | ✅ [#765](https://github.com/awslabs/stickler/pull/765) | Score a NumPy scalar as its Python value |
@@ -101,7 +106,6 @@
 | [Arize-ai/openinference](https://github.com/Arize-ai/openinference) | 🟡 [#4868](https://github.com/Arize-ai/openinference/pull/4868) | Record name and input of custom tool calls in chat completions |
 | [miyuchina/mistletoe](https://github.com/miyuchina/mistletoe) | 🟡 [#402](https://github.com/miyuchina/mistletoe/pull/402) | Keep no-break spaces when word wrapping |
 | [ai-dynamo/aiperf](https://github.com/ai-dynamo/aiperf) | 🟡 [#1929](https://github.com/ai-dynamo/aiperf/pull/1929) | Keep prefix squeeze from lengthening traces |
-| [disgoorg/disgo](https://github.com/disgoorg/disgo) | 🟡 [#705](https://github.com/disgoorg/disgo/pull/705) | Allow sending fail_if_not_exists as false |
 | [syntax-tree/mdast-util-directive](https://github.com/syntax-tree/mdast-util-directive) | 🟡 [#25](https://github.com/syntax-tree/mdast-util-directive/pull/25) | Fix escaping of labels of leaf and container directives |
 | [syntax-tree/mdast-util-directive](https://github.com/syntax-tree/mdast-util-directive) | 🟡 [#24](https://github.com/syntax-tree/mdast-util-directive/pull/24) | Fix escaping of colons after escaped characters |
 | [aixolotl/microsoft-planner-mcp](https://github.com/aixolotl/microsoft-planner-mcp) | 🟡 [#99](https://github.com/aixolotl/microsoft-planner-mcp/pull/99) | A task filter with a doubled quote in a string drops the rest of the filter |
