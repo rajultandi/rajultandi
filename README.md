@@ -16,7 +16,7 @@
 <p align="center"><img src="assets/contributions.svg" alt="Open-source contributions: merged and in-review pull requests by project" width="520"></p>
 
 <!-- prs:start -->
-✅ **[49 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[38 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 37 projects. Every merged PR comes with a regression test. This section refreshes itself every hour.
+✅ **[50 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[37 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 37 projects. Every merged PR comes with a regression test. This section refreshes itself every hour.
 
 <details>
 <summary><b>Every pull request</b></summary>
@@ -74,8 +74,8 @@
 | [go-telegram/bot](https://github.com/go-telegram/bot) | ✅ [#341](https://github.com/go-telegram/bot/pull/341) | Set and read game scores of inline messages |
 | [go-telegram/bot](https://github.com/go-telegram/bot) | ✅ [#340](https://github.com/go-telegram/bot/pull/340) | Decode the gift of a user star transaction |
 | [go-telegram/bot](https://github.com/go-telegram/bot) | 🟡 [#348](https://github.com/go-telegram/bot/pull/348) | Allow sending false for allows_revoting and can_restrict_members |
+| [atlassian-api/atlassian-python-api](https://github.com/atlassian-api/atlassian-python-api) | ✅ [#1832](https://github.com/atlassian-api/atlassian-python-api/pull/1832) | [Jira] JiraCloud: call the Connect and Forge app endpoints at their own path |
 | [atlassian-api/atlassian-python-api](https://github.com/atlassian-api/atlassian-python-api) | ✅ [#1817](https://github.com/atlassian-api/atlassian-python-api/pull/1817) | [Bitbucket] merge_pull_request: apply merge_strategy on Server/Data Center |
-| [atlassian-api/atlassian-python-api](https://github.com/atlassian-api/atlassian-python-api) | 🟡 [#1832](https://github.com/atlassian-api/atlassian-python-api/pull/1832) | [Jira] JiraCloud: call the Connect and Forge app endpoints at their own path |
 | [taoqf/node-html-parser](https://github.com/taoqf/node-html-parser) | ✅ [#403](https://github.com/taoqf/node-html-parser/pull/403) | Match tag names in selectors case-insensitively |
 | [taoqf/node-html-parser](https://github.com/taoqf/node-html-parser) | ✅ [#392](https://github.com/taoqf/node-html-parser/pull/392) | Clone all children of the root element |
 | [taoqf/node-html-parser](https://github.com/taoqf/node-html-parser) | ✅ [#389](https://github.com/taoqf/node-html-parser/pull/389) | Keep words apart in structuredText when a line break is next to an inline element |
