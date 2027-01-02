@@ -16,7 +16,7 @@
 <p align="center"><img src="assets/contributions.svg" alt="Open-source contributions: merged and in-review pull requests by project" width="520"></p>
 
 <!-- prs:start -->
-✅ **[51 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[37 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 37 projects. Every merged PR comes with a regression test. This section refreshes itself every hour.
+✅ **[51 merged](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Amerged+-user%3Arajultandi)** · 🟡 **[41 in review](https://github.com/search?type=pullrequests&q=is%3Apr+author%3Arajultandi+is%3Aopen+-user%3Arajultandi)** across 37 projects. Every merged PR comes with a regression test. This section refreshes itself every hour.
 
 <details>
 <summary><b>Every pull request</b></summary>
@@ -30,6 +30,7 @@
 | [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | ✅ [#1000](https://github.com/ai-job-search-dev/ai-job-search/pull/1000) | Hide text with a zero-alpha colour (part of #785) |
 | [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | ✅ [#975](https://github.com/ai-job-search-dev/ai-job-search/pull/975) | Hide content-visibility:hidden, filter:opacity(0) and overflow:clip boxes (part of #785) |
 | [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | ✅ [#971](https://github.com/ai-job-search-dev/ai-job-search/pull/971) | Hide text in its background's colour (part of #785) |
+| [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | 🟡 [#1035](https://github.com/ai-job-search-dev/ai-job-search/pull/1035) | Read text numbers grouped with an apostrophe or a repeated separator |
 | [postcss/postcss](https://github.com/postcss/postcss) | ✅ [#2242](https://github.com/postcss/postcss/pull/2242) | Apply previous source maps when map.absolute is set |
 | [postcss/postcss](https://github.com/postcss/postcss) | 🟡 [#2244](https://github.com/postcss/postcss/pull/2244) | Rebase previous source map sources in NoWorkResult |
 | [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | ✅ [#7570](https://github.com/pipecat-ai/pipecat/pull/7570) | Drop binary messages that aren't UTF-8 in the RTVI client instead of disconnecting |
@@ -77,12 +78,15 @@
 | [go-telegram/bot](https://github.com/go-telegram/bot) | 🟡 [#348](https://github.com/go-telegram/bot/pull/348) | Allow sending false for allows_revoting and can_restrict_members |
 | [atlassian-api/atlassian-python-api](https://github.com/atlassian-api/atlassian-python-api) | ✅ [#1832](https://github.com/atlassian-api/atlassian-python-api/pull/1832) | [Jira] JiraCloud: call the Connect and Forge app endpoints at their own path |
 | [atlassian-api/atlassian-python-api](https://github.com/atlassian-api/atlassian-python-api) | ✅ [#1817](https://github.com/atlassian-api/atlassian-python-api/pull/1817) | [Bitbucket] merge_pull_request: apply merge_strategy on Server/Data Center |
+| [atlassian-api/atlassian-python-api](https://github.com/atlassian-api/atlassian-python-api) | 🟡 [#1870](https://github.com/atlassian-api/atlassian-python-api/pull/1870) | [Confluence] get_all_draft_pages_from_space_through_cql: return the drafts of the space |
+| [atlassian-api/atlassian-python-api](https://github.com/atlassian-api/atlassian-python-api) | 🟡 [#1869](https://github.com/atlassian-api/atlassian-python-api/pull/1869) | [Bitbucket] Accept the default time format function again |
 | [taoqf/node-html-parser](https://github.com/taoqf/node-html-parser) | ✅ [#403](https://github.com/taoqf/node-html-parser/pull/403) | Match tag names in selectors case-insensitively |
 | [taoqf/node-html-parser](https://github.com/taoqf/node-html-parser) | ✅ [#392](https://github.com/taoqf/node-html-parser/pull/392) | Clone all children of the root element |
 | [taoqf/node-html-parser](https://github.com/taoqf/node-html-parser) | ✅ [#389](https://github.com/taoqf/node-html-parser/pull/389) | Keep words apart in structuredText when a line break is next to an inline element |
 | [honojs/middleware](https://github.com/honojs/middleware) | ✅ [#2417](https://github.com/honojs/middleware/pull/2417) | Validate a required body only with the schema of its content type |
 | [honojs/middleware](https://github.com/honojs/middleware) | ✅ [#2401](https://github.com/honojs/middleware/pull/2401) | Keep quotes inside page descriptions in the RSS feed |
 | [honojs/middleware](https://github.com/honojs/middleware) | ✅ [#2379](https://github.com/honojs/middleware/pull/2379) | Read GET parameters that contain a literal question mark |
+| [honojs/middleware](https://github.com/honojs/middleware) | 🟡 [#2508](https://github.com/honojs/middleware/pull/2508) | Match header names case-insensitively |
 | [disgoorg/disgo](https://github.com/disgoorg/disgo) | ✅ [#705](https://github.com/disgoorg/disgo/pull/705) | Allow sending fail_if_not_exists as false |
 | [llm-d/llm-d-inference-sim](https://github.com/llm-d/llm-d-inference-sim) | ✅ [#1112](https://github.com/llm-d/llm-d-inference-sim/pull/1112) | Report max_model_len as null for LoRA adapters |
 | [llm-d/llm-d-inference-sim](https://github.com/llm-d/llm-d-inference-sim) | ✅ [#1102](https://github.com/llm-d/llm-d-inference-sim/pull/1102) | Return vLLM's success message on adapter load and unload |
